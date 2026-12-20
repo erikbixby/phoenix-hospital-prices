@@ -1,0 +1,61 @@
+code,plain_name,payer_name,plan_name,negotiated_dollar
+80048,Basic metabolic panel (blood test),UHC,NAVIGATE,8.46
+80048,Basic metabolic panel (blood test),UHC,NON OPTIONS,8.46
+80048,Basic metabolic panel (blood test),CIGNA SELECT,ALL PRODUCTS,33.11
+80048,Basic metabolic panel (blood test),BLUE CROSS,ALL PRODUCTS,35.12
+80048,Basic metabolic panel (blood test),CIGNA,SUREFIT,35.75
+80048,Basic metabolic panel (blood test),CIGNA,ALL PRODUCTS,40.15
+80048,Basic metabolic panel (blood test),BLUE CROSS,EXCLUSIVE NETWORK,49.38
+80048,Basic metabolic panel (blood test),INTEL,ALL PRODUCTS,179.2
+80048,Basic metabolic panel (blood test),HEALTHCOMP,ALL PRODUCTS,179.2
+80048,Basic metabolic panel (blood test),AETNA,ALL PRODUCTS,205.18
+80048,Basic metabolic panel (blood test),ANTIDOTE,ALL PRODUCTS,291.2
+80048,Basic metabolic panel (blood test),CIGNA,TXP LIFESOURCE TRANSPLANT,311.81
+80048,Basic metabolic panel (blood test),AETNA,HEALTHEZ,328.38
+80048,Basic metabolic panel (blood test),CIGNA,BEHAVIORAL HEALTH,358.4
+80048,Basic metabolic panel (blood test),MULTIPLAN,ALL PRODUCTS,358.4
+80053,Comprehensive metabolic panel (blood test),UHC,NAVIGATE,10.56
+80053,Comprehensive metabolic panel (blood test),UHC,NON OPTIONS,10.56
+80053,Comprehensive metabolic panel (blood test),CIGNA SELECT,ALL PRODUCTS,41.3
+80053,Comprehensive metabolic panel (blood test),BLUE CROSS,ALL PRODUCTS,43.79
+80053,Comprehensive metabolic panel (blood test),CIGNA,SUREFIT,44.59
+80053,Comprehensive metabolic panel (blood test),CIGNA,ALL PRODUCTS,50.08
+80053,Comprehensive metabolic panel (blood test),BLUE CROSS,EXCLUSIVE NETWORK,61.6
+80053,Comprehensive metabolic panel (blood test),INTEL,ALL PRODUCTS,446.0
+80053,Comprehensive metabolic panel (blood test),HEALTHCOMP,ALL PRODUCTS,446.0
+80053,Comprehensive metabolic panel (blood test),AETNA,ALL PRODUCTS,510.67
+80053,Comprehensive metabolic panel (blood test),ANTIDOTE,ALL PRODUCTS,724.75
+80053,Comprehensive metabolic panel (blood test),CIGNA,TXP LIFESOURCE TRANSPLANT,776.04
+80053,Comprehensive metabolic panel (blood test),AETNA,HEALTHEZ,817.3
+80053,Comprehensive metabolic panel (blood test),CIGNA,BEHAVIORAL HEALTH,892.0
+80053,Comprehensive metabolic panel (blood test),MULTIPLAN,ALL PRODUCTS,892.0
+80061,Lipid panel (cholesterol and triglycerides),UHC,NAVIGATE,13.39
+80061,Lipid panel (cholesterol and triglycerides),UHC,NON OPTIONS,13.39
+80061,Lipid panel (cholesterol and triglycerides),CIGNA SELECT,ALL PRODUCTS,52.37
+80061,Lipid panel (cholesterol and triglycerides),BLUE CROSS,ALL PRODUCTS,55.53
+80061,Lipid panel (cholesterol and triglycerides),CIGNA,SUREFIT,56.55
+80061,Lipid panel (cholesterol and triglycerides),CIGNA,ALL PRODUCTS,63.51
+80061,Lipid panel (cholesterol and triglycerides),BLUE CROSS,EXCLUSIVE NETWORK,78.13
+80061,Lipid panel (cholesterol and triglycerides),INTEL,ALL PRODUCTS,81.6
+80061,Lipid panel (cholesterol and triglycerides),HEALTHCOMP,ALL PRODUCTS,81.6
+80061,Lipid panel (cholesterol and triglycerides),AETNA,ALL PRODUCTS,93.43
+80061,Lipid panel (cholesterol and triglycerides),ANTIDOTE,ALL PRODUCTS,132.6
+80061,Lipid panel (cholesterol and triglycerides),CIGNA,TXP LIFESOURCE TRANSPLANT,141.98
+80061,Lipid panel (cholesterol and triglycerides),AETNA,HEALTHEZ,149.53
+80061,Lipid panel (cholesterol and triglycerides),CIGNA,BEHAVIORAL HEALTH,163.2
+80061,Lipid panel (cholesterol and triglycerides),MULTIPLAN,ALL PRODUCTS,163.2
+85025,Complete blood count with differential,UHC,NAVIGATE,7.77
+85025,Complete blood count with differential,UHC,NON OPTIONS,7.77
+85025,Complete blood count with differential,CIGNA SELECT,ALL PRODUCTS,30.4
+85025,Complete blood count with differential,BLUE CROSS,ALL PRODUCTS,32.22
+85025,Complete blood count with differential,CIGNA,SUREFIT,32.83
+85025,Complete blood count with differential,CIGNA,ALL PRODUCTS,36.87
+85025,Complete blood count with differential,BLUE CROSS,EXCLUSIVE NETWORK,45.29
+85025,Complete blood count with differential,INTEL,ALL PRODUCTS,76.0
+85025,Complete blood count with differential,HEALTHCOMP,ALL PRODUCTS,76.0
+85025,Complete blood count with differential,AETNA,ALL PRODUCTS,87.02
+85025,Complete blood count with differential,ANTIDOTE,ALL PRODUCTS,123.5
+85025,Complete blood count with differential,CIGNA,TXP LIFESOURCE TRANSPLANT,132.24
+85025,Complete blood count with differential,AETNA,HEALTHEZ,139.27
+85025,Complete blood count with differential,CIGNA,BEHAVIORAL HEALTH,152.0
+85025,Complete blood count with differential,MULTIPLAN,ALL PRODUCTS,152.0

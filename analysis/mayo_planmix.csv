@@ -1,0 +1,13 @@
+code,plain_name,plans,tpa_plans,median_all,median_without_tpa
+43239,Upper GI endoscopy with biopsy,858.0,508.0,3362.4,2577.84
+45378,"Colonoscopy, diagnostic",857.0,508.0,3265.2,2503.32
+45380,Colonoscopy with biopsy,860.0,509.0,3755.7,2879.37
+470,Hip or knee replacement (major lower-extremity joint) without major complications,30.0,0.0,50280.71,50280.71
+70450,"CT scan, head or brain, without contrast",857.0,508.0,774.0,593.4
+72148,MRI of lower spine (lumbar),858.0,508.0,1733.4,1328.94
+74177,CT scan of abdomen and pelvis with contrast,858.0,508.0,1913.4,1466.94
+76700,Ultrasound of abdomen,858.0,509.0,581.4,445.74
+80048,Basic metabolic panel (blood test),860.0,510.0,172.8,132.48
+80053,Comprehensive metabolic panel (blood test),859.0,509.0,337.5,258.75
+80061,Lipid panel (cholesterol and triglycerides),860.0,509.0,90.9,69.69
+85025,Complete blood count with differential,858.0,508.0,32.4,24.84

@@ -1,0 +1,14 @@
+{"hospital_name": "Json Hospital", "last_updated_on": "2026-07-01", "version": "3.0.0",
+ "location_name": ["Json Hospital East", "Json Hospital West"],
+ "license_information": {"license_number": "H0003", "state": "AZ"},
+ "standard_charge_information": [
+  {"description": "BASIC METABOLIC PANEL", "code_information": [{"code": "300", "type": "RC"}, {"code": "80048", "type": "CPT"}],
+   "standard_charges": [{"setting": "outpatient", "billing_class": "facility", "gross_charge": 210.0, "discounted_cash": 105.50, "minimum": 12.34, "maximum": 168,
+     "payers_information": [
+       {"payer_name": "Aetna", "plan_name": "Commercial|PPO", "standard_charge_dollar": 12.34, "methodology": "fee schedule"},
+       {"payer_name": "MultiPlan", "plan_name": "All Plans", "standard_charge_percentage": 80, "median_amount": 168.00, "10th_percentile": 150, "90th_percentile": 168, "count": "11", "methodology": "percent of total billed charges"}]}]},
+  {"description": "CYSTOSCOPY", "code_information": [{"code": "52000", "type": "CPT"}],
+   "standard_charges": [{"setting": "outpatient", "gross_charge": 900, "payers_information": [{"payer_name": "Aetna", "plan_name": "PPO", "standard_charge_dollar": 400, "methodology": "fee schedule"}]}]},
+  {"description": "CESAREAN DELIVERY", "code_information": [{"code": "59510", "type": "CPT"}, {"code": "59510", "type": "HCPCS"}],
+   "standard_charges": [{"setting": "inpatient", "gross_charge": 14000, "discounted_cash": 7000, "modifier_code": ["22", "52"]}]}
+ ]}

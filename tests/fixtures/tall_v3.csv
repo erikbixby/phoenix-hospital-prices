@@ -1,0 +1,10 @@
+hospital_name,last_updated_on,version,location_name,hospital_address,license_number|AZ,attestation,attester_name
+Test Hospital,2026-09-01,3.0.0,Test Hospital Main,"1 Main St, Phoenix, AZ",H0001,true,A Person
+description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,billing_class,setting,modifiers,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard_charge | methodology,standard_charge|min,standard_charge|max,additional_generic_notes
+CT HEAD WO CONTRAST,1001,CDM,70450,CPT,350,RC,facility,outpatient,,1200.00,600.00,Aetna,Commercial PPO,410.25,,,,,,,fee schedule,300.10,900.00,
+CT HEAD WO CONTRAST,1001,CDM,70450,CPT,350,RC,facility,outpatient,,1200.00,600.00,Cigna,Open Access,,85.5,,512.40,400.00,700.00,14,percent of total billed charges,300.10,900.00,
+"COLONOSCOPY
+WITH BIOPSY",2002,CDM,45378,HCPCS,45380,HCPCS,facility,outpatient,,3000,1500,UnitedHealthcare,Choice Plus,1999.99,,,,,,,case rate,1000,2500,
+CT HEAD PROFESSIONAL,3003,CDM,70450,CPT,,,professional,outpatient,26,250,,Aetna,Commercial PPO,95.00,,,,,,,fee schedule,,,
+HIP REPLACEMENT,,,0470,MS-DRG,,,facility,inpatient,,55000,N/A,BCBS Arizona,PPO,,,DRG base rate x weight,,,,,other,,,
+UNRELATED ITEM,4004,CDM,99999,CPT,,,facility,outpatient,,10,5,Aetna,Commercial PPO,4,,,,,,,fee schedule,,,

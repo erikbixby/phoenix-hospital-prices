@@ -1,0 +1,22 @@
+code_type,code,plain_name,setting,cms_list_source
+CPT,70450,"CT scan, head or brain, without contrast",outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,72148,MRI of lower spine (lumbar),outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,74177,CT scan of abdomen and pelvis with contrast,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,76700,Ultrasound of abdomen,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,77067,"Mammogram, screening, both breasts",outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,80048,Basic metabolic panel (blood test),outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,80053,Comprehensive metabolic panel (blood test),outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,80061,Lipid panel (cholesterol and triglycerides),outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,85025,Complete blood count with differential,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,43239,Upper GI endoscopy with biopsy,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,45378,"Colonoscopy, diagnostic",outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,45380,Colonoscopy with biopsy,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,47562,Gallbladder removal (laparoscopic),outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,49505,"Groin (inguinal) hernia repair, age 5+",outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,29881,Knee arthroscopy with cartilage (meniscus) removal,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,66984,Cataract removal with lens insertion,outpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,59400,"Vaginal delivery, routine obstetric care",inpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+CPT,59510,"Cesarean delivery, routine obstetric care",inpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+MS-DRG,470,Hip or knee replacement (major lower-extremity joint) without major complications,inpatient,CMS-1717-F2 Table 3 (84 FR 65571-65572) https://www.govinfo.gov/content/pkg/FR-2019-11-27/html/2019-24931.htm
+MS-DRG,807,"Vaginal delivery without sterilization or D&C, without complications",inpatient,added 2026-12-19: childbirth by MS-DRG (not on the CMS 70-service list; FY2024+ MS-DRG definitions)
+MS-DRG,788,"Cesarean delivery without sterilization, without complications",inpatient,added 2026-12-19: childbirth by MS-DRG (not on the CMS 70-service list; FY2024+ MS-DRG definitions)

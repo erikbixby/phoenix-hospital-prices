@@ -1,0 +1,19 @@
+Data license
+
+The data files in this repository -- out/, analysis/, the CSV files at the top level (hospitals.csv,
+procedures.csv, payers_crosswalk.csv), the CSV files in verify/ and spotcheck/, and the downloads
+on the page (https://erikbixby.com/hospital-prices/) -- are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+
+Credit: "Erik Bixby, erikbixby.com".
+
+The same license covers the written reports and logs in verify/ and spotcheck/ (report.md, REPORT.md,
+crosscheck.log). spotcheck/mayo-raw-lines.txt quotes lines from Mayo Clinic's own published price file,
+which, like every hospital price file, belongs to the hospital that published it.
+
+The code is licensed separately under the MIT License (LICENSE). The underlying price files belong to the
+hospitals that published them. reference/ holds public data from the Centers for Medicare & Medicaid
+Services (CMS Hospital General Information), which is not covered by this license; reference/SOURCE.md
+also cites the Arizona Department of Health Services hospital list used to build hospitals.csv.

@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phoenix hospital prices compared: {{N_HOSPITALS}} hospitals, {{N_PROCEDURES}} procedures | Erik Bixby</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="canonical" href="https://erikbixby.com/hospital-prices/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://erikbixby.com/hospital-prices/">
+<meta property="og:title" content="{{HEADLINE}}">
+<meta property="og:description" content="{{OG_DESCRIPTION}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Head CT: what insurers pay each Phoenix-area hospital, from {{CT_LO}} to {{CT_HI}}. Erik Bixby.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{HEADLINE}}">
+<meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23173a34'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23f6f1e7' text-anchor='middle'%3EEB%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --ink: #1c211f;
+    --muted: #5d6661;
+    --rule: #d9d1c0;
+    --accent: #1f5c50;
+    --card: #fffdf8;
+    /* chart roles: system colors in fixed legend order (validated on --card), heat poles, flags */
+    --sys-1: #257de0; --sys-2: #f47230; --sys-3: #00b894; --sys-4: #f2a600;
+    --sys-5: #ee7fac; --sys-6: #008a17; --sys-7: #6a4ce2; --sys-8: #ec4647;
+    --heat-lo: #2f6fd0; --heat-hi: #e07b20;
+    --grid: #e6dfd0;
+    --warn: #8a5300;
+    --flag: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121715;
+      --ink: #ece7db;
+      --muted: #9aa49e;
+      --rule: #2a322f;
+      --accent: #7fcbb7;
+      --card: #181e1c;
+      --sys-1: #338ced; --sys-2: #e76624; --sys-3: #00a888; --sys-4: #d28e05;
+      --sys-5: #e24d8b; --sys-6: #0aac23; --sys-7: #9887ef; --sys-8: #eb6263;
+      --heat-lo: #3f7fe0; --heat-hi: #e88a35;
+      --grid: #26302c;
+      --warn: #f2b55c;
+      --flag: #ff8a80;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+  header .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .name { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 700; letter-spacing: 0.01em; }
+  .name a { color: inherit; text-decoration: none; }
+  .tag { color: var(--muted); font-size: 0.875rem; display: flex; flex-direction: column; text-align: right; line-height: 1.35; }
+  @media (max-width: 34rem) { .tag { text-align: left; } }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.12;
+    font-weight: 700;
+    margin: 4rem 0 1.5rem;
+    text-wrap: balance;
+  }
+  .lede { font-size: 1.2rem; margin: 0 0 1.25rem; }
+  a { color: var(--accent); text-underline-offset: 0.18em; }
+  a:active { opacity: 0.75; }
+  .cta {
+    display: inline-block;
+    margin: 1.5rem 0 0;
+    padding: 0.8rem 1.4rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.4rem;
+  }
+  .cta:hover, .cta:focus-visible { filter: brightness(1.1); }
+  .cta:active { filter: brightness(0.92); transform: translateY(1px); }
+  .section { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 4rem 0 1rem; text-wrap: balance; }
+  .fine { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  .closing { margin: 0 0 4rem; }
+  footer { padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.875rem; }
+  .foot { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
+  html, body { overflow-x: clip; }
+
+  /* ---- story ---- */
+  .byline { color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem; }
+  .byline span + span::before { content: "\00b7"; margin: 0 0.5rem; }
+  .findings p { margin: 0 0 1.1rem; }
+  .findings strong { font-family: Georgia, "Times New Roman", serif; }
+  .caveats, .method-list { padding-left: 1.2rem; margin: 0 0 1rem; }
+  .caveats li, .method-list li { margin: 0 0 0.6rem; }
+  .downloads { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.6rem; }
+  .downloads li { background: var(--card); border: 1px solid var(--rule); border-radius: 0.6rem; padding: 0.9rem 1.2rem; }
+  .downloads a { font-weight: 600; }
+  .downloads span { display: block; color: var(--muted); font-size: 0.9rem; }
+
+  /* figures break out of the text column, up to 74rem; on a phone they are the column */
+  .fig {
+    margin: 2.5rem calc(50% - min(37rem, 50vw - 1.25rem));
+    background: var(--card); border: 1px solid var(--rule); border-radius: 0.6rem;
+    padding: 1.25rem 1.4rem; min-width: 0;
+    display: flex; flex-direction: column; gap: 0.85rem;
+  }
+  @media (max-width: 34rem) { .fig { padding: 1rem 0.9rem; } }
+  .fig h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; margin: 0; line-height: 1.25; text-wrap: balance; }
+  .fig p { margin: 0; max-width: 46rem; }
+  .cap { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+  .row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center; }
+  .ctl-label { font-size: 0.85rem; color: var(--muted); }
+  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 0.4rem; overflow: hidden; flex-wrap: wrap; }
+  .seg button, .btn {
+    font: inherit; font-size: 0.85rem; background: var(--card); color: var(--ink);
+    border: 0; padding: 0.3rem 0.75rem; cursor: pointer; line-height: 1.4;
+  }
+  .seg button + button { border-left: 1px solid var(--rule); }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  .btn { border: 1px solid var(--rule); border-radius: 0.4rem; min-width: 2.25rem; font-size: 1rem; }
+  .fig button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .chip { position: relative; display: inline-flex; }
+  .chip input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .chip span { padding: 0.2rem 0.7rem; border: 1px solid var(--rule); border-radius: 999px; font-size: 0.85rem; white-space: nowrap; }
+  .chip input:checked + span { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .chip input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chip:hover span { border-color: var(--muted); }
+  .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; font-size: 0.85rem; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .sw-ring { width: 11px; height: 11px; border-radius: 50%; display: inline-block; border: 2px solid var(--muted); }
+  .scale { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; }
+  .grad { display: inline-block; width: 180px; max-width: 40vw; height: 12px; border-radius: 3px; border: 1px solid var(--rule);
+    background: linear-gradient(to right, color-mix(in oklab, var(--heat-lo) 72%, var(--card)), var(--card), color-mix(in oklab, var(--heat-hi) 72%, var(--card))); }
+
+  .chart { position: relative; width: 100%; min-width: 0; }
+  .chart svg { display: block; width: 100%; overflow: visible; font-family: inherit; }
+  .chart text { fill: var(--muted); font-size: 12px; }
+  .chart .lab { fill: var(--ink); font-size: 13px; }
+  .chart .tick line { stroke: var(--grid); }
+  .chart .domain { stroke: var(--rule); }
+  .chart .status { color: var(--muted); font-size: 0.9rem; padding: 1rem 0; }
+  .tip { position: absolute; pointer-events: none; background: var(--card); border: 1px solid var(--rule);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); border-radius: 0.4rem; padding: 0.5rem 0.65rem; font-size: 0.82rem;
+    line-height: 1.45; min-width: 170px; max-width: 280px; z-index: 3; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .tip b { font-weight: 600; }
+  .hit { cursor: pointer; }
+  .hit:focus-visible { outline: 2px solid var(--accent); }
+
+  .heatscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.heat { border-collapse: separate; border-spacing: 2px; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .heat th, .heat td { padding: 0; border: 0; vertical-align: middle; }
+  .heat th.hname { text-align: right; padding-right: 8px; white-space: nowrap; font-weight: 400; color: var(--ink);
+    position: sticky; left: 0; background: var(--card); z-index: 1; font-size: 13px; }
+  .heat th.hname .sw { margin-right: 6px; }
+  .heat thead th { vertical-align: bottom; }
+  .heat thead button { writing-mode: vertical-rl; transform: rotate(180deg); font: inherit; font-size: 12px; background: none; border: 0;
+    color: var(--muted); cursor: pointer; padding: 4px 0; text-align: left; white-space: nowrap; }
+  .heat thead button:hover { color: var(--ink); }
+  .heat thead button[aria-current="true"] { color: var(--ink); font-weight: 600; text-decoration: underline; }
+  .heat td.cell { width: 38px; min-width: 38px; height: 22px; text-align: center; border-radius: 3px; color: var(--ink); }
+  .heat td.cell[tabindex] { cursor: pointer; }
+  .heat td.cell:empty { box-shadow: inset 0 0 0 1px var(--rule); }
+  .heat td.cell[tabindex]:hover, .heat td.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -1px; }
+  .heat td.typ { font-weight: 600; }
+  .heat td.gapcol { width: 8px; min-width: 8px; }
+  .heat tr.gap td { height: 6px; }
+
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.score { border-collapse: collapse; width: 100%; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+  .score th, .score td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .score thead th { font-weight: 600; color: var(--muted); vertical-align: bottom; }
+  .score tbody th { font-weight: 400; white-space: nowrap; }
+  .score tbody th .sw { margin-right: 6px; }
+  .score .num { text-align: right; white-space: nowrap; }
+  .score .note { min-width: 14rem; color: var(--muted); }
+  .score .warn { color: var(--warn); font-weight: 600; }
+  .score .flag { color: var(--flag); font-weight: 600; }
+  .rule { background: var(--bg); border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.7rem 0.9rem; font-size: 0.9rem; }
+</style>
+<script type="application/ld+json">
+{{JSONLD_HTML}}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="name"><a href="/">Erik Bixby</a></span>
+    <span class="tag"><span>Veteran-owned, in Phoenix, Arizona</span><span>Working with clients remotely</span></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+  <h1>{{HEADLINE}}</h1>
+
+  <p class="lede">Insurers pay one Phoenix-area hospital {{CT_LO}} for a head CT and another {{CT_HI}}, and whether
+  paying cash beats insurance depends on which hospital system you walk into.</p>
+
+  <p>Federal rules make every hospital publish a file of its prices. Almost nobody reads them. This page compares
+  {{N_HOSPITALS}} of them, across {{N_PROCEDURES}} common procedures, and shows how much of each file you can actually use.</p>
+
+  <p class="byline"><span>By Erik Bixby</span><span>Hospital files dated <time datetime="{{DATE_OLDEST_ISO}}">{{DATE_OLDEST}}</time>
+  to <time datetime="{{DATE_NEWEST_ISO}}">{{DATE_NEWEST}}</time></span><span>{{PUBLISHED_LINE}}</span></p>
+
+  <h2 class="section">What the files show</h2>
+  <div class="findings">
+    <p><strong>The same procedure costs very different amounts.</strong> For a CT scan of the head, the typical rate
+    commercial insurers have negotiated runs from {{CT_LO}} at {{CT_LO_H}} to {{CT_HI}} at {{CT_HI_H}}: {{CT_X}} times
+    as much. A lower-back MRI runs from {{MRI_LO}} to {{MRI_HI}} ({{MRI_X}} times). On {{N_GE3}} of the {{N_PROCEDURES}}
+    procedures, the most expensive hospital’s rate is at least three times the cheapest’s. {{PED_SENTENCE}} {{WIDE_SENTENCE}}</p>
+
+    <p><strong>Childbirth varies least.</strong> A vaginal birth without complications runs from {{VB_LO}} to
+    {{VB_HI}} ({{VB_X}} times), and a C-section from {{CS_LO}} to {{CS_HI}} ({{CS_X}} times): the two narrowest spreads
+    of the {{N_PROCEDURES}} procedures. Every other procedure spreads wider, from {{NEXT_NARROWEST_X}} times up.</p>
+
+    <p><strong>Whether cash beats insurance depends on the hospital system.</strong> If you haven’t met your
+    deductible, you generally pay your insurer’s negotiated rate yourself, so a lower cash price is worth knowing
+    about. {{CASH_SENTENCE}} {{CASH_NONE_SENTENCE}} (The counts are hospital-and-procedure pairs where the file posts
+    both prices.)</p>
+
+    <p><strong>The sharpest contrast is at Abrazo.</strong> Abrazo hospitals have the lowest commercial rate of the
+    {{N_HOSPITALS}} hospitals on {{ABZ_LOWEST}} of the {{N_PROCEDURES}} procedures. Yet at {{ABZ_CT_WHO}}, the posted
+    cash price for a head CT is {{ABZ_CT_CASH}}, about {{ABZ_CT_X}} times the {{ABZ_CT_COM}} insurers typically pay
+    there. For a comprehensive metabolic panel, a routine blood test, it’s {{ABZ_CMP_CASH}} in cash against
+    {{ABZ_CMP_COM}} ({{ABZ_CMP_X}} times). The files show why: in all {{ABZ_LINES}} cases in this comparison where an Abrazo
+    hospital posts both, its cash price is exactly its list price minus {{ABZ_PCT_OFF}}, while insurers’ negotiated rates sit far
+    below list. The files don’t show other discounts a hospital may offer, such as financial assistance, so if you’re
+    paying out of pocket, ask.</p>
+  </div>
+
+  <section class="fig" id="all-procedures" aria-labelledby="h-all">
+    <h2 id="h-all">Every hospital compared, every procedure</h2>
+    <p class="cap">Each square is a hospital’s price divided by the typical (median) hospital’s price for that
+    procedure, so a $10 blood test and a $15,000 birth share one scale. Blue is cheaper than typical, orange pricier;
+    an empty square means no price posted. Click a procedure’s name to sort by it, or a square to open that procedure
+    in the next chart.</p>
+    <div class="row">
+      <span class="ctl-label" id="l-measure">Price</span>
+      <div class="seg" data-group="measure" role="group" aria-labelledby="l-measure">
+        <button type="button" data-val="commercial" aria-pressed="true">What insurers pay</button><button type="button" data-val="cash" aria-pressed="false">Cash price</button>
+      </div>
+      <span class="ctl-label" id="l-heatsort">Sort</span>
+      <div class="seg" data-group="heatSort" role="group" aria-labelledby="l-heatsort">
+        <button type="button" data-val="system" aria-pressed="true">By system</button><button type="button" data-val="name" aria-pressed="false">A–Z</button><button type="button" data-val="typical" aria-pressed="false">Cheapest overall</button>
+      </div>
+    </div>
+    <div class="scale"><span>¼× typical</span><i class="grad"></i><span>4× typical</span><span>(colors stop deepening past these)</span></div>
+    <div class="chart" id="heat"><p class="status">Loading the chart…</p></div>
+    <p class="cap">“Typical” is the median of that hospital’s squares: under 1× means it usually prices below the
+    typical hospital. Cash squares compare cash prices with the typical hospital’s cash price.</p>
+    <noscript><p class="cap">The interactive charts need JavaScript. The same numbers are in the downloads under “How it was made”.</p></noscript>
+  </section>
+
+  <section class="fig" id="one-procedure" aria-labelledby="h-one">
+    <h2 id="h-one">One procedure, every hospital</h2>
+    <div class="row">
+      <button type="button" class="btn" data-step="-1" aria-label="Previous procedure">‹</button>
+      <button type="button" class="btn" data-step="1" aria-label="Next procedure">›</button>
+      <span class="cap" id="proc-note" aria-live="polite"></span>
+    </div>
+    <div class="chips" role="radiogroup" aria-label="Procedure" id="chips"></div>
+    <div class="row">
+      <span class="ctl-label" id="l-dotsort">Sort</span>
+      <div class="seg" data-group="dotSort" role="group" aria-labelledby="l-dotsort">
+        <button type="button" data-val="system" aria-pressed="true">By system</button><button type="button" data-val="name" aria-pressed="false">A–Z</button><button type="button" data-val="price" aria-pressed="false">By price</button>
+      </div>
+      <span class="cap">Tip: pick a procedure, then flip through them with the arrow keys.</span>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="dots"><p class="status">Loading the chart…</p></div>
+    <p class="cap">Filled dot: the typical rate commercial insurers negotiated (the median across that hospital’s
+    commercial plans). Open ring: the hospital’s posted cash price. Log scale, so each step to the right multiplies the
+    price. A blank row means that hospital posts no price for this procedure.</p>
+  </section>
+
+  <section class="fig" id="spread" aria-labelledby="h-spread">
+    <h2 id="h-spread">How much prices vary, procedure by procedure</h2>
+    <p class="cap">The most expensive hospital’s typical commercial rate divided by the cheapest’s. Click a bar to see
+    that procedure in the chart above.</p>
+    <div class="chart" id="spread-bars"><p class="status">Loading the chart…</p></div>
+  </section>
+
+  <section class="fig" id="cash" aria-labelledby="h-cash">
+    <h2 id="h-cash">Is the cash price lower than what insurers pay?</h2>
+    <p class="cap">Share of procedures where a hospital’s posted cash price is below its own typical commercial rate,
+    by hospital system. Across all systems: {{CASH_OVERALL}}% of {{CASH_PAIRS}} hospital-and-procedure pairs.</p>
+    <div class="chart" id="cash-bars"><p class="status">Loading the chart…</p></div>
+  </section>
+
+  <section class="fig" id="scorecard" aria-labelledby="h-score">
+    <h2 id="h-score">How usable each hospital’s file is</h2>
+    <p class="cap">“Rates in dollars” is the share of a file’s insurer rates for these procedures given as a dollar
+    amount, rather than only as a percentage of the bill or a formula, which can’t be compared without the bill.
+    Placeholders are $1.00 rates. Neither placeholders nor implausible prices are used anywhere on this page. Click a
+    file date to open that hospital’s file (some run to gigabytes).</p>
+    <div class="tablewrap">
+      <table class="score">
+        <thead><tr>
+          <th scope="col">Hospital</th><th scope="col">System</th><th scope="col" class="num">File dated</th>
+          <th scope="col" class="num">Procedures found</th><th scope="col" class="num">Rates in dollars</th>
+          <th scope="col" class="num">$1 placeholders</th><th scope="col" class="num">Implausible rates</th>
+          <th scope="col" class="num">Implausible list prices</th><th scope="col">Note</th>
+        </tr></thead>
+        <tbody>
+{{SCORECARD_ROWS_HTML}}
+        </tbody>
+      </table>
+    </div>
+    <p class="rule"><strong>The implausible-price rule.</strong> A list price is set aside when it is under
+    {{RULE_PCT}} of the typical hospital’s list price for that procedure <em>and</em> the hospital’s own contracts
+    contradict it: an insurer’s rate on the same line is more than {{RULE_X}} times the list price, and contracts pay
+    at or below list. A negotiated rate is set aside when it is under {{RULE_PCT}} of the typical hospital’s commercial
+    rate, or when it sits at or below such a broken list price. A cheap price the hospital’s own contracts agree with
+    stays in.</p>
+  </section>
+
+  <h2 class="section">What these numbers are, and aren’t</h2>
+  <ul class="caveats">
+    <li><strong>A negotiated rate isn’t your bill.</strong> What you pay depends on your plan’s deductible,
+    coinsurance and out-of-pocket limit. Doctors’ fees (the radiologist, surgeon or anesthesiologist) are billed
+    separately and aren’t included.</li>
+    <li><strong>Facility charges only.</strong> These are the hospital’s own charges for the procedure. Professional
+    fees and lines with billing modifiers are left out.</li>
+    <li><strong>“What insurers pay” is a median of plans.</strong> For each commercial plan in a hospital’s file, one
+    number (the median, if the plan lists several), then the median across those plans. Each plan counts once,
+    however many people it covers. Medicare, Medicaid and Medicare Advantage rates are left out, and so are plans
+    the file doesn’t name clearly enough to tell whether they’re commercial. Rates set per day (per diem) are left
+    out too, because they can’t be compared with a price for the whole procedure. For the {{N_OUTPATIENT}} outpatient
+    procedures, prices a file posts only for an inpatient stay are left out as well.</li>
+    <li><strong>A median can fall between two groups.</strong> When some of a hospital’s plans pay a fixed fee and
+    others a percentage of the list price, the median can fall between the two groups, and adding or dropping a single plan can move it a long way. Phoenix
+    Children’s lab panels show how much the plan mix matters: for a comprehensive metabolic panel, its
+    {{PCH_CMP_N}} commercial plans run from {{PCH_CMP_LO}} to {{PCH_CMP_HI}}, {{PCH_CMP_N_LO}} of them under
+    {{PCH_CMP_CUT}}, and the median, {{PCH_CMP_MED}}, falls in the upper group. That split is part of why its lab
+    prices sit far above most hospitals’.</li>
+    <li><strong>The files are only as accurate as the hospitals make them.</strong> Each file’s own date is in the
+    table above; they run from {{DATE_OLDEST}} to {{DATE_NEWEST}}, and prices may have changed since.</li>
+    <li><strong>Phoenix Children’s is a pediatric hospital.</strong> It often prices highest; compare it with care.</li>
+    <li><strong>Mayo Clinic’s rates are mostly a share of its list price.</strong> Its file gives nearly every insurer
+    rate as a percentage of the bill, often 90%, and works out the dollar figure itself. For many of these contracts it
+    also notes no final payments in the year before the file was posted. Many of its contracts are with
+    third-party administrators and out-of-state plans: {{MAYO_TPA_N}} of the {{MAYO_PLANS_N}} commercial contracts
+    behind its head-CT figure. Leave those out and its typical head-CT rate is {{MAYO_CT_NOTPA}} rather than
+    {{MAYO_CT_ALL}}. Mayo posts no childbirth prices.</li>
+    <li><strong>Two Abrazo files aren’t compared.</strong> Abrazo Surprise Hospital’s file is a copy of Abrazo
+    Arrowhead Campus’s price list, so it’s left out. Abrazo Scottsdale Campus’s file has no insurer rates for these
+    procedures.</li>
+    <li><strong>Placeholders and implausible prices are excluded.</strong> {{N_PLACEHOLDER}} rates of $1.00 or less
+    were dropped as placeholders, {{PLACEHOLDER_WHERE}}. {{N_IMPL_RATES}} negotiated rates and {{N_IMPL_CHARGES}} list
+    prices failed the implausible-price rule above. Each hospital’s counts are in the table.</li>
+{{DEAD_ITEM_HTML}}
+  </ul>
+
+  <h2 class="section">How it was made</h2>
+  <p>Under the federal hospital price transparency rule (45 CFR Part 180), every hospital must post a
+  machine-readable file of its prices. These are the files of the general acute-care hospitals in Maricopa County
+  (psychiatric, rehabilitation, long-term acute-care, surgical and cancer specialty, and federal hospitals aren’t
+  included, nor are a freestanding ER and two micro-hospitals): {{N_FILES}} files in {{N_FORMATS}} different
+  layouts. From each one, {{N_PROCEDURES}} procedures are compared:
+  {{N_CMS_PROCEDURES}} from the federal government’s list of “shoppable services” every hospital must price, plus
+  childbirth by diagnosis group (MS-DRG 807 for a vaginal birth and 788 for a C-section, both without
+  complications). The list’s own childbirth codes are global codes that several hospitals price identically, so the
+  diagnosis groups are used instead (the full extract below still includes those two codes).</p>
+  <ul class="method-list">
+    <li><strong>Computed twice.</strong> A second script, written separately from the first, re-read the raw files
+    and re-derived every extracted row.</li>
+    <li><strong>Checked by hand.</strong> {{N_SPOT}} figures, picked at random plus the ones behind the sharpest
+    claims above, were looked up by hand in the hospitals’ own files; {{N_SPOT_MATCH}} of {{N_SPOT}} matched. (The
+    hospitals’ online price estimators couldn’t be used for this: they ask for your insurance details and estimate
+    your share, not the posted price.)</li>
+    <li><strong>Built the way I work for clients.</strong> AI agents did the downloading, parsing and arithmetic;
+    the rules were set and the results checked at every step.</li>
+  </ul>
+  <!-- CODE-LINK -->
+  <ul class="downloads">
+    <li><a href="/hospital-prices/data/hospital-prices-summary.csv" download>Summary (CSV, {{SUMMARY_KB}})</a>
+    <span>{{SUMMARY_ROWS}} rows, one per hospital and procedure: the prices on this page.</span></li>
+    <li><a href="/hospital-prices/data/hospital-prices-extract.zip" download>Full extract (CSV in a zip, {{EXTRACT_MB}})</a>
+    <span>All {{EXTRACT_ROWS}} price lines pulled from the files, before any of the rules above, with a pointer to each
+    line in the hospital’s own file. A short README inside explains the columns.</span></li>
+  </ul>
+  <p>The data is yours to reuse, commercially too, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.
+  Credit “Erik Bixby, erikbixby.com”.</p>
+  </article>
+
+  <h2 class="section">Your business has data like this</h2>
+  <p>Hospitals have been publishing these files for years, and hardly anyone reads them. Your business has its own
+  version: the invoices, the quotes, the job history, the export from the system you’ve used for a decade. An
+  afternoon with it can show you what nobody has had time to look for: the customers you’re underpricing, the jobs
+  that always run long, the report somebody rebuilds by hand every week.</p>
+  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself.</p>
+
+  <a class="cta" href="https://cal.com/erikbixby/intro" data-cal-link="erikbixby/intro" data-cal-namespace="intro" data-cal-config='{"layout":"month_view"}'>Tell me about your data</a>
+  <p class="fine closing">A free 20-minute call, booked right here. Or write to <a href="mailto:hello@erikbixby.com?subject=Our%20data">hello@erikbixby.com</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap foot"><span>© 2026 Erik Bixby</span><a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a><a href="/privacy.html">Privacy</a></div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+<script>
+/*CHARTS*/
+</script>
+<script>
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", "intro", { origin: "https://app.cal.com" });
+  // The buttons are ordinary links to the booking page. Once Cal.com's script has loaded they open the
+  // popup instead; if it is blocked or slow, the link still works.
+  const calScript = document.head.querySelector('script[src$="/embed/embed.js"]');
+  if (calScript) calScript.addEventListener("load", () => { window.calReady = true; });
+  document.addEventListener("click", (e) => {
+    if (window.calReady && e.target.closest("[data-cal-link]")) e.preventDefault();
+  });
+  Cal.ns.intro("ui", { hideEventTypeDetails: false, layout: "month_view", cssVarsPerTheme: { light: { "cal-brand": "#1f5c50" }, dark: { "cal-brand": "#7fcbb7" } } });
+</script>
+</body>
+</html>
