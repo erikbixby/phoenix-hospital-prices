@@ -28,7 +28,7 @@ them 21.5 GB on its own) are not here; `src/download.py` fetches them again from
 | `out/quality.csv` | One row per hospital file: its date, format, how many of the 19 procedures it covers, and how often rates come as dollars, percentages or formulas. |
 | `verify/verify.py` | Independent re-extraction, written from the CMS templates without reading `src/` or `tests/`. Its result is in `verify/report.md`: 63,488 of 63,488 rows identical. |
 | `verify/verify_analysis.py` | Independent re-computation of the page's figures from `out/prices.csv`. |
-| `spotcheck/` | 32 figures checked by hand against the raw files: 20 across the hospitals and 12 at Mayo, each set drawn at random plus the rows behind the page's sharpest claims (`REPORT.md`). |
+| `spotcheck/` | 32 figures looked up one at a time in the raw files: 20 across the hospitals and 12 at Mayo, each set drawn at random plus the rows behind the page's sharpest claims (`REPORT.md`). |
 | `analysis/first_look.py` | The analysis: filters to facility, commercial, no-modifier rows, applies the placeholder and implausible-price rules, writes one row per hospital and procedure. |
 | `public/build.py` | Builds the page from the analysis: chart data, downloads, the filled-in HTML, and the share image. It also checks the page's qualitative claims against the data and stops if one no longer holds. |
 

@@ -19,6 +19,12 @@ Writes (public/):
   og-hospital-prices.png                   1200x630 share image
 It prints every placeholder and its value. Rerunning on the same inputs gives byte-identical output.
 
+  python3 -I public/build.py --claim   also writes the "checked every month" strip under the byline and the update
+                                       log at the end of the article, from refresh/runlog.jsonl (one record per run
+                                       of the monthly refresh job, refresh/refresh.py). Off by default: nothing is
+                                       claimed until the job has run once end to end. Without --claim the page is
+                                       exactly what it was before the flag existed.
+
 The prose makes a few qualitative claims ("childbirth varies least", "Abrazo's cash price is a flat cut off list").
 Each one is checked here; if the data stops supporting it, the build stops and says which sentence to rewrite.
 """
@@ -160,7 +166,7 @@ def load():
     return t, q, hosp, procs, imp
 
 
-def build():
+def build(with_claim=False):
     t, q, hosp, procs, imp = load()
 
     # full names: first_look.py keys hospitals by a shortened name; map back through quality.csv
@@ -587,6 +593,8 @@ Use it for anything, commercial included; credit "Erik Bixby, erikbixby.com".
     js = (PUB / 'charts.js').read_text()
     assert '</script' not in js.lower() and page.count('/*CHARTS*/') == 1
     page = page.replace('/*CHARTS*/', js.rstrip('\n'))
+    if with_claim:
+        page = add_refresh_claim(page)
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.html').write_text(page)
 
@@ -606,6 +614,75 @@ Use it for anything, commercial included; credit "Erik Bixby, erikbixby.com".
 
 
 HEADLINE = 'Same procedure, different Phoenix hospital, very different price'
+
+# ---------- --claim: the "checked every month" strip and the update log ----------
+RUNLOG = B / 'refresh' / 'runlog.jsonl'
+# The only outcomes the page shows, each a fixed sentence: a no-change month (the job commits it by itself) and a
+# change Erik published. Failed, waiting, auto-held and Erik-held runs never reach the page (a Hold changes nothing
+# public).
+OUTCOME_TEXT = {
+    'no_change': 'no prices changed.',
+    'published': 'the new prices were re-checked and published {published}.',
+}
+
+
+def read_runlog(path=RUNLOG):
+    """Run records of the monthly refresh job, oldest first (dry runs are never written here)."""
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+
+
+def files_phrase(names):
+    n = len(names)
+    word = 'file' if n == 1 else 'files'
+    if n == 0:
+        return ''
+    if n <= 3:
+        return f'{num_word(n)} {word} changed ({join_and(names)})'
+    return f'{num_word(n)} {word} changed'
+
+
+def runlog_line(r):
+    """One plain-English line per run."""
+    when = f'<time datetime="{html.escape(r["checked_on"])}">{nice_date(r["checked_on"])}</time>'
+    n = int(r['files_checked'])
+    text = f'checked {n} hospital price files; '
+    changed = r.get('files_changed') or []
+    if changed:
+        text += files_phrase(changed) + '; '
+    text += OUTCOME_TEXT[r['outcome']].format(published=nice_date(r['published_on']) if r.get('published_on') else '')
+    gone = r.get('files_unavailable') or []
+    if gone:
+        text += (f' {num_word(len(gone)).capitalize()} file{"" if len(gone) == 1 else "s"} couldn\u2019t be fetched '
+                 f'({join_and(gone)}); the page keeps the last good data.')
+    return f'{when}: {html.escape(text, quote=False)}'
+
+
+def add_refresh_claim(page, records=None):
+    """Insert the strip after the byline and the update log before the end of the article."""
+    records = [r for r in (read_runlog() if records is None else records) if r['outcome'] in OUTCOME_TEXT]
+    claim(records, 'the page says when it was last checked (--claim needs at least one completed run)')
+    last = max(r['checked_on'] for r in records)
+    # "prices last changed" moves only when a published run moved a figure (not for a downloads-only refresh)
+    pub = [r['published_on'] for r in records if r['outcome'] == 'published' and r.get('published_on')
+           and r.get('figures_moved', True)]
+    changed = max(pub) if pub else PUBLISHED
+    claim(changed, 'the page says when its prices last changed (needs PUBLISHED or a published run)')
+    strip = ('<p class="byline" id="checked"><span>Checked every month by a scheduled job</span>'
+             f'<span>Last checked <time datetime="{last}">{nice_date(last)}</time></span>'
+             f'<span>Prices last changed <time datetime="{changed}">{nice_date(changed)}</time></span>'
+             '<span><a href="#updates">What changed</a></span></p>')
+    items = '\n'.join(f'    <li>{runlog_line(r)}</li>' for r in sorted(records, key=lambda r: r['checked_on'], reverse=True))
+    log = ('  <h2 class="section" id="updates">Update log</h2>\n'
+           '  <p>A scheduled job re-checks every hospital\u2019s price file once a month. When a file changes, its '
+           'prices are extracted twice, re-verified against the raw file, and published only after a person reviews '
+           'what moved.</p>\n'
+           f'  <ul>\n{items}\n  </ul>\n')
+    assert page.count('<p class="byline">') == 1 and page.count('  </article>') == 1
+    i = page.index('</p>', page.index('<p class="byline">')) + len('</p>')
+    page = page[:i] + '\n  ' + strip + page[i:]
+    return page.replace('  </article>', log + '  </article>')
 
 
 def make_og(t, sidx, n_h):
@@ -669,6 +746,6 @@ def make_og(t, sidx, n_h):
 
 if __name__ == '__main__':
     try:
-        build()
+        build(with_claim='--claim' in sys.argv[1:])
     except CopyCheck as e:
         sys.exit('STOPPED: ' + str(e))
