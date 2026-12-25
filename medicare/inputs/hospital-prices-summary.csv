@@ -1,0 +1,571 @@
+procedure,procedure_full,code_type,code,hospital,system,commercial_median,cash_price,list_price
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Abrazo Arizona Heart Hospital,Abrazo (Tenet),368.12,17637.75,23517.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Abrazo Arrowhead Campus,Abrazo (Tenet),368.12,17637.75,23517.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Abrazo Cave Creek Hospital,Abrazo (Tenet),368.12,,
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Abrazo Central Campus,Abrazo (Tenet),368.12,,
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Abrazo West Campus,Abrazo (Tenet),368.12,,
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner - University Medical Center Phoenix,Banner Health,1379.88,604.57,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Baywood Medical Center,Banner Health,1413.54,571.79,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Boswell Medical Center,Banner Health,1079.30,579.08,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Del E. Webb Medical Center,Banner Health,1079.30,637.35,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Desert Medical Center,Banner Health,1379.88,710.19,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Estrella Medical Center,Banner Health,1379.88,724.76,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Gateway Medical Center,Banner Health,1413.54,477.10,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Heart Hospital,Banner Health,1185.37,586.36,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Ocotillo Medical Center,Banner Health,1379.88,965.13,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Banner Thunderbird Medical Center,Banner Health,1379.88,702.91,3642.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Chandler Regional Medical Center,Dignity Health (CommonSpirit),1462.00,,
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),1526.00,1629.19,8739.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),1526.00,1976.34,8739.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Deer Valley Medical Center,HonorHealth,548.25,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Four Peaks Medical Center,HonorHealth,557.06,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth John C. Lincoln Medical Center,HonorHealth,548.25,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,548.25,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Scottsdale Shea Medical Center,HonorHealth,548.25,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,547.08,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Sonoran Crossing Medical Center,HonorHealth,547.08,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,HonorHealth Tempe Medical Center,HonorHealth,547.08,5350.00,5350.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Mayo Clinic Hospital,Mayo Clinic,1913.40,1594.50,2126.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),1318.00,1835.90,7112.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Phoenix Children's Hospital,Phoenix Children's,2869.00,,5015.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),1615.44,2080.47,5537.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Valleywise Health Medical Center,Valleywise Health,598.00,428.12,7500.00
+Abdomen & pelvis CT,CT scan of abdomen and pelvis with contrast,CPT,74177,Wickenburg Community Hospital,independent,1216.34,2954.25,4545.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Abrazo Arizona Heart Hospital,Abrazo (Tenet),238.95,3815.25,5087.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Abrazo Arrowhead Campus,Abrazo (Tenet),238.95,3815.25,5087.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Abrazo Cave Creek Hospital,Abrazo (Tenet),238.95,,
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Abrazo Central Campus,Abrazo (Tenet),134.57,,
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Abrazo West Campus,Abrazo (Tenet),238.95,,
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner - University Medical Center Phoenix,Banner Health,342.40,223.36,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Baywood Medical Center,Banner Health,343.28,204.80,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Boswell Medical Center,Banner Health,308.16,94.72,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Del E. Webb Medical Center,Banner Health,308.16,220.80,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Desert Medical Center,Banner Health,335.36,277.76,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Estrella Medical Center,Banner Health,342.40,254.72,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Gateway Medical Center,Banner Health,343.28,221.44,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Heart Hospital,Banner Health,315.67,89.60,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Ocotillo Medical Center,Banner Health,344.16,250.88,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Banner Thunderbird Medical Center,Banner Health,335.36,264.96,640.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Chandler Regional Medical Center,Dignity Health (CommonSpirit),796.69,675.06,2434.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),485.23,369.50,1982.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),485.23,448.24,1982.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Deer Valley Medical Center,HonorHealth,190.43,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Four Peaks Medical Center,HonorHealth,215.46,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth John C. Lincoln Medical Center,HonorHealth,190.43,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,190.43,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Scottsdale Shea Medical Center,HonorHealth,190.43,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,180.00,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Sonoran Crossing Medical Center,HonorHealth,180.00,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,HonorHealth Tempe Medical Center,HonorHealth,180.00,2413.00,2413.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Mayo Clinic Hospital,Mayo Clinic,581.40,484.50,646.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),328.29,628.32,2434.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Phoenix Children's Hospital,Phoenix Children's,535.89,,1080.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),507.82,837.90,2230.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Valleywise Health Medical Center,Valleywise Health,195.23,128.29,1100.00
+Abdominal ultrasound,Ultrasound of abdomen,CPT,76700,Wickenburg Community Hospital,independent,310.95,882.05,1357.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Abrazo Arizona Heart Hospital,Abrazo (Tenet),7.61,1027.50,1370.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Abrazo Arrowhead Campus,Abrazo (Tenet),7.61,519.00,692.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Abrazo Cave Creek Hospital,Abrazo (Tenet),7.61,,
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Abrazo Central Campus,Abrazo (Tenet),7.61,,
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Abrazo West Campus,Abrazo (Tenet),7.61,,
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner - University Medical Center Phoenix,Banner Health,29.31,60.32,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Baywood Medical Center,Banner Health,31.14,47.88,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Boswell Medical Center,Banner Health,25.00,56.93,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Del E. Webb Medical Center,Banner Health,25.00,58.06,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Desert Medical Center,Banner Health,30.23,56.55,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Estrella Medical Center,Banner Health,30.23,59.57,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Gateway Medical Center,Banner Health,32.23,62.58,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Heart Hospital,Banner Health,27.46,31.67,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Ocotillo Medical Center,Banner Health,30.23,73.89,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Banner Thunderbird Medical Center,Banner Health,30.23,59.57,377.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Chandler Regional Medical Center,Dignity Health (CommonSpirit),26.27,156.98,566.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),36.38,49.04,263.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),36.38,59.48,263.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Deer Valley Medical Center,HonorHealth,21.23,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Four Peaks Medical Center,HonorHealth,21.87,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth John C. Lincoln Medical Center,HonorHealth,21.23,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,21.23,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Scottsdale Shea Medical Center,HonorHealth,21.23,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,18.02,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Sonoran Crossing Medical Center,HonorHealth,18.02,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,HonorHealth Tempe Medical Center,HonorHealth,18.02,380.00,380.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Mayo Clinic Hospital,Mayo Clinic,172.80,144.00,192.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),20.29,78.86,305.46
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Phoenix Children's Hospital,Phoenix Children's,179.20,,448.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),28.91,146.17,389.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Valleywise Health Medical Center,Valleywise Health,10.15,9.73,350.00
+Basic metabolic panel,Basic metabolic panel (blood test),CPT,80048,Wickenburg Community Hospital,independent,28.18,274.30,422.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Abrazo Arizona Heart Hospital,Abrazo (Tenet),6.99,498.00,664.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Abrazo Arrowhead Campus,Abrazo (Tenet),6.99,253.50,338.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Abrazo Cave Creek Hospital,Abrazo (Tenet),6.99,,
+Blood count (CBC),Complete blood count with differential,CPT,85025,Abrazo Central Campus,Abrazo (Tenet),6.99,,
+Blood count (CBC),Complete blood count with differential,CPT,85025,Abrazo West Campus,Abrazo (Tenet),6.99,,
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner - University Medical Center Phoenix,Banner Health,26.92,15.19,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Baywood Medical Center,Banner Health,27.14,37.35,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Boswell Medical Center,Banner Health,22.95,15.36,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Del E. Webb Medical Center,Banner Health,22.95,15.85,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Desert Medical Center,Banner Health,27.03,15.69,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Estrella Medical Center,Banner Health,27.03,18.76,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Gateway Medical Center,Banner Health,28.63,14.36,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Heart Hospital,Banner Health,25.21,5.32,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Ocotillo Medical Center,Banner Health,27.03,22.99,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Banner Thunderbird Medical Center,Banner Health,27.03,15.28,83.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Chandler Regional Medical Center,Dignity Health (CommonSpirit),24.12,75.44,272.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),33.40,49.59,266.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),33.40,60.16,266.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Deer Valley Medical Center,HonorHealth,19.50,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Four Peaks Medical Center,HonorHealth,20.07,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth John C. Lincoln Medical Center,HonorHealth,19.50,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,19.50,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Scottsdale Shea Medical Center,HonorHealth,19.50,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,16.55,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Sonoran Crossing Medical Center,HonorHealth,16.55,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,HonorHealth Tempe Medical Center,HonorHealth,16.55,281.00,281.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Mayo Clinic Hospital,Mayo Clinic,32.40,27.00,36.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),18.63,37.12,143.77
+Blood count (CBC),Complete blood count with differential,CPT,85025,Phoenix Children's Hospital,Phoenix Children's,76.00,,190.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),26.53,100.33,267.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Valleywise Health Medical Center,Valleywise Health,9.32,8.94,140.00
+Blood count (CBC),Complete blood count with differential,CPT,85025,Wickenburg Community Hospital,independent,25.87,141.70,218.00
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Abrazo Arizona Heart Hospital,Abrazo (Tenet),12241.67,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Abrazo Arrowhead Campus,Abrazo (Tenet),11730.15,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Abrazo Cave Creek Hospital,Abrazo (Tenet),11855.27,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Abrazo Central Campus,Abrazo (Tenet),10605.76,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Abrazo West Campus,Abrazo (Tenet),12424.33,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner - University Medical Center Phoenix,Banner Health,18423.01,13600.76,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Baywood Medical Center,Banner Health,15632.82,8777.47,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Boswell Medical Center,Banner Health,15730.33,8919.93,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Del E. Webb Medical Center,Banner Health,15275.55,8962.22,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Desert Medical Center,Banner Health,14875.20,11921.74,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Estrella Medical Center,Banner Health,16614.78,11134.06,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Gateway Medical Center,Banner Health,15769.48,12606.59,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Heart Hospital,Banner Health,14709.67,9380.38,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Ocotillo Medical Center,Banner Health,15370.88,9637.30,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Banner Thunderbird Medical Center,Banner Health,17141.29,10809.80,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Chandler Regional Medical Center,Dignity Health (CommonSpirit),18478.00,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),14065.00,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),14065.00,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Deer Valley Medical Center,HonorHealth,11843.42,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Four Peaks Medical Center,HonorHealth,13529.63,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth John C. Lincoln Medical Center,HonorHealth,12293.95,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,11922.90,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Scottsdale Shea Medical Center,HonorHealth,11398.99,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,11717.58,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Sonoran Crossing Medical Center,HonorHealth,11603.15,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,HonorHealth Tempe Medical Center,HonorHealth,14794.81,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),18478.00,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Phoenix Children's Hospital,Phoenix Children's,17230.01,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),24663.00,,
+C-section,"Cesarean delivery without sterilization, without complications",MS-DRG,788,Valleywise Health Medical Center,Valleywise Health,12573.63,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Abrazo Arizona Heart Hospital,Abrazo (Tenet),4077.50,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Abrazo Arrowhead Campus,Abrazo (Tenet),3344.25,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Abrazo Cave Creek Hospital,Abrazo (Tenet),3680.25,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Abrazo Central Campus,Abrazo (Tenet),4077.50,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Abrazo West Campus,Abrazo (Tenet),3012.50,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Chandler Regional Medical Center,Dignity Health (CommonSpirit),5020.00,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),3286.00,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),3286.00,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Deer Valley Medical Center,HonorHealth,3743.21,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Four Peaks Medical Center,HonorHealth,3756.61,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth John C. Lincoln Medical Center,HonorHealth,3743.21,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,3743.21,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Scottsdale Shea Medical Center,HonorHealth,3743.21,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,3756.61,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Sonoran Crossing Medical Center,HonorHealth,3756.61,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,HonorHealth Tempe Medical Center,HonorHealth,3756.61,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),5148.28,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Phoenix Children's Hospital,Phoenix Children's,11675.18,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),7072.26,,
+Cataract surgery,Cataract removal with lens insertion,CPT,66984,Valleywise Health Medical Center,Valleywise Health,3600.00,2832.03,4500.00
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Abrazo Arizona Heart Hospital,Abrazo (Tenet),1321.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Abrazo Arrowhead Campus,Abrazo (Tenet),1346.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Abrazo Cave Creek Hospital,Abrazo (Tenet),1549.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Abrazo Central Campus,Abrazo (Tenet),1321.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Abrazo West Campus,Abrazo (Tenet),1550.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner - University Medical Center Phoenix,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Baywood Medical Center,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Boswell Medical Center,Banner Health,2756.26,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Del E. Webb Medical Center,Banner Health,2756.26,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Desert Medical Center,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Estrella Medical Center,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Gateway Medical Center,Banner Health,2764.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Ocotillo Medical Center,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Banner Thunderbird Medical Center,Banner Health,3384.17,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Chandler Regional Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),2401.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),2401.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Deer Valley Medical Center,HonorHealth,2050.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Four Peaks Medical Center,HonorHealth,2164.50,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth John C. Lincoln Medical Center,HonorHealth,2050.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,2050.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Scottsdale Shea Medical Center,HonorHealth,2050.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,2164.50,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Sonoran Crossing Medical Center,HonorHealth,2164.50,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,HonorHealth Tempe Medical Center,HonorHealth,2164.50,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Mayo Clinic Hospital,Mayo Clinic,3265.20,2721.00,3628.00
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Phoenix Children's Hospital,Phoenix Children's,2337.60,,2922.00
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),3618.00,,
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Valleywise Health Medical Center,Valleywise Health,1588.00,1141.19,3010.00
+Colonoscopy,"Colonoscopy, diagnostic",CPT,45378,Wickenburg Community Hospital,independent,3261.52,7712.44,11865.29
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Abrazo Arizona Heart Hospital,Abrazo (Tenet),1321.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Abrazo Arrowhead Campus,Abrazo (Tenet),1346.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Abrazo Cave Creek Hospital,Abrazo (Tenet),1549.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Abrazo Central Campus,Abrazo (Tenet),1321.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Abrazo West Campus,Abrazo (Tenet),1550.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner - University Medical Center Phoenix,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Baywood Medical Center,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Boswell Medical Center,Banner Health,2508.20,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Del E. Webb Medical Center,Banner Health,2508.20,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Desert Medical Center,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Estrella Medical Center,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Gateway Medical Center,Banner Health,2764.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Ocotillo Medical Center,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Banner Thunderbird Medical Center,Banner Health,3079.60,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Chandler Regional Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),2401.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),2401.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Deer Valley Medical Center,HonorHealth,2050.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Four Peaks Medical Center,HonorHealth,2164.50,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth John C. Lincoln Medical Center,HonorHealth,2050.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,2050.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Scottsdale Shea Medical Center,HonorHealth,2050.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,2164.50,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Sonoran Crossing Medical Center,HonorHealth,2164.50,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,HonorHealth Tempe Medical Center,HonorHealth,2164.50,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Mayo Clinic Hospital,Mayo Clinic,3755.70,3129.75,4173.00
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Phoenix Children's Hospital,Phoenix Children's,2881.60,,3602.00
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),3618.00,,
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Valleywise Health Medical Center,Valleywise Health,1787.68,1468.45,3520.00
+Colonoscopy with biopsy,Colonoscopy with biopsy,CPT,45380,Wickenburg Community Hospital,independent,3561.57,9938.26,15289.63
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Abrazo Arizona Heart Hospital,Abrazo (Tenet),9.50,1455.00,1940.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Abrazo Arrowhead Campus,Abrazo (Tenet),9.50,1455.00,1940.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Abrazo Cave Creek Hospital,Abrazo (Tenet),9.50,,
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Abrazo Central Campus,Abrazo (Tenet),9.50,,
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Abrazo West Campus,Abrazo (Tenet),9.50,,
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner - University Medical Center Phoenix,Banner Health,36.59,107.36,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Baywood Medical Center,Banner Health,38.87,85.22,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Boswell Medical Center,Banner Health,31.20,101.32,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Del E. Webb Medical Center,Banner Health,31.20,103.33,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Desert Medical Center,Banner Health,37.73,100.65,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Estrella Medical Center,Banner Health,37.73,106.02,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Gateway Medical Center,Banner Health,40.23,111.39,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Heart Hospital,Banner Health,34.27,56.36,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Ocotillo Medical Center,Banner Health,37.73,131.52,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Banner Thunderbird Medical Center,Banner Health,37.73,106.02,671.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Chandler Regional Medical Center,Dignity Health (CommonSpirit),32.77,363.05,1309.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),45.40,121.74,653.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),45.40,147.68,653.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Deer Valley Medical Center,HonorHealth,26.51,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Four Peaks Medical Center,HonorHealth,27.28,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth John C. Lincoln Medical Center,HonorHealth,26.51,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,26.51,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Scottsdale Shea Medical Center,HonorHealth,26.51,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,22.49,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Sonoran Crossing Medical Center,HonorHealth,22.49,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,HonorHealth Tempe Medical Center,HonorHealth,22.49,603.00,603.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Mayo Clinic Hospital,Mayo Clinic,337.50,281.25,375.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),25.31,171.69,665.06
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Phoenix Children's Hospital,Phoenix Children's,446.00,,1115.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),36.07,155.19,413.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Valleywise Health Medical Center,Valleywise Health,12.67,12.14,380.00
+Comprehensive metabolic panel,Comprehensive metabolic panel (blood test),CPT,80053,Wickenburg Community Hospital,independent,35.16,413.40,636.00
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Abrazo Arizona Heart Hospital,Abrazo (Tenet),5855.50,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Abrazo Arrowhead Campus,Abrazo (Tenet),5676.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Abrazo Cave Creek Hospital,Abrazo (Tenet),5676.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Abrazo Central Campus,Abrazo (Tenet),5855.50,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Abrazo West Campus,Abrazo (Tenet),5531.50,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner - University Medical Center Phoenix,Banner Health,9741.13,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Baywood Medical Center,Banner Health,9741.13,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Boswell Medical Center,Banner Health,9562.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Del E. Webb Medical Center,Banner Health,9562.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Desert Medical Center,Banner Health,9903.07,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Estrella Medical Center,Banner Health,9903.07,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Gateway Medical Center,Banner Health,9741.13,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Ocotillo Medical Center,Banner Health,9741.13,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Banner Thunderbird Medical Center,Banner Health,9903.07,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Chandler Regional Medical Center,Dignity Health (CommonSpirit),6838.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),3812.02,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),3812.02,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Deer Valley Medical Center,HonorHealth,7053.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Four Peaks Medical Center,HonorHealth,7470.04,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth John C. Lincoln Medical Center,HonorHealth,7053.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,7053.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Scottsdale Shea Medical Center,HonorHealth,7053.00,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,7546.81,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Sonoran Crossing Medical Center,HonorHealth,7546.81,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,HonorHealth Tempe Medical Center,HonorHealth,7546.81,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),7101.50,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Phoenix Children's Hospital,Phoenix Children's,11400.00,,14250.00
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),10092.80,,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Valleywise Health Medical Center,Valleywise Health,6967.16,7418.74,
+Gallbladder removal,Gallbladder removal (laparoscopic),CPT,47562,Wickenburg Community Hospital,independent,9794.00,27485.15,42284.84
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Abrazo Arizona Heart Hospital,Abrazo (Tenet),108.97,5959.50,7946.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Abrazo Arrowhead Campus,Abrazo (Tenet),108.97,5959.50,7946.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Abrazo Cave Creek Hospital,Abrazo (Tenet),108.97,,
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Abrazo Central Campus,Abrazo (Tenet),108.97,,
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Abrazo West Campus,Abrazo (Tenet),108.97,,
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner - University Medical Center Phoenix,Banner Health,416.88,271.54,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Baywood Medical Center,Banner Health,427.30,271.54,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Boswell Medical Center,Banner Health,387.61,286.18,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Del E. Webb Medical Center,Banner Health,387.61,287.80,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Desert Medical Center,Banner Health,416.88,308.94,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Estrella Medical Center,Banner Health,416.88,282.92,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Gateway Medical Center,Banner Health,439.33,247.15,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Heart Hospital,Banner Health,389.10,188.62,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Ocotillo Medical Center,Banner Health,416.88,313.82,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Banner Thunderbird Medical Center,Banner Health,416.88,317.07,1626.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Chandler Regional Medical Center,Dignity Health (CommonSpirit),1002.00,,
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),1234.00,678.23,3638.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),1234.00,822.74,3638.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Deer Valley Medical Center,HonorHealth,167.11,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Four Peaks Medical Center,HonorHealth,168.34,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth John C. Lincoln Medical Center,HonorHealth,167.11,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,167.11,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Scottsdale Shea Medical Center,HonorHealth,167.11,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,165.35,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Sonoran Crossing Medical Center,HonorHealth,165.35,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,HonorHealth Tempe Medical Center,HonorHealth,165.35,3985.00,3985.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Mayo Clinic Hospital,Mayo Clinic,774.00,645.00,860.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),936.00,903.76,3501.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Phoenix Children's Hospital,Phoenix Children's,1740.00,,2500.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),1439.00,1422.55,3786.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Valleywise Health Medical Center,Valleywise Health,213.33,128.29,4000.00
+Head CT,"CT scan, head or brain, without contrast",CPT,70450,Wickenburg Community Hospital,independent,376.66,2355.60,3624.00
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Abrazo Arizona Heart Hospital,Abrazo (Tenet),2988.25,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Abrazo Arrowhead Campus,Abrazo (Tenet),2666.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Abrazo Cave Creek Hospital,Abrazo (Tenet),2900.25,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Abrazo Central Campus,Abrazo (Tenet),3372.25,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Abrazo West Campus,Abrazo (Tenet),2372.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner - University Medical Center Phoenix,Banner Health,6379.81,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Baywood Medical Center,Banner Health,6379.81,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Boswell Medical Center,Banner Health,6303.96,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Del E. Webb Medical Center,Banner Health,6303.96,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Desert Medical Center,Banner Health,6341.89,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Estrella Medical Center,Banner Health,6341.89,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Gateway Medical Center,Banner Health,6303.96,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Ocotillo Medical Center,Banner Health,6379.81,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Banner Thunderbird Medical Center,Banner Health,6341.89,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Chandler Regional Medical Center,Dignity Health (CommonSpirit),3647.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),3162.28,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),3162.28,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Deer Valley Medical Center,HonorHealth,4858.59,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Four Peaks Medical Center,HonorHealth,4544.79,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth John C. Lincoln Medical Center,HonorHealth,4858.59,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,4858.59,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Scottsdale Shea Medical Center,HonorHealth,4858.59,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,5141.91,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Sonoran Crossing Medical Center,HonorHealth,5141.91,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,HonorHealth Tempe Medical Center,HonorHealth,5141.91,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),3859.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Phoenix Children's Hospital,Phoenix Children's,8967.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),5188.00,,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Valleywise Health Medical Center,Valleywise Health,3517.00,4393.67,
+Hernia repair,"Groin (inguinal) hernia repair, age 5+",CPT,49505,Wickenburg Community Hospital,independent,4611.44,30959.39,47629.83
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Abrazo Arizona Heart Hospital,Abrazo (Tenet),22068.54,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Abrazo Arrowhead Campus,Abrazo (Tenet),20709.04,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Abrazo Cave Creek Hospital,Abrazo (Tenet),22436.00,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Abrazo Central Campus,Abrazo (Tenet),20689.38,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Abrazo West Campus,Abrazo (Tenet),22584.53,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner - University Medical Center Phoenix,Banner Health,51973.25,29937.58,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Baywood Medical Center,Banner Health,51175.14,19320.70,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Boswell Medical Center,Banner Health,50803.17,19634.27,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Del E. Webb Medical Center,Banner Health,49343.19,19727.36,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Desert Medical Center,Banner Health,49642.95,26241.76,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Estrella Medical Center,Banner Health,52084.16,24507.95,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Gateway Medical Center,Banner Health,51507.15,27749.23,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Heart Hospital,Banner Health,49969.57,20647.80,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Ocotillo Medical Center,Banner Health,50752.64,21213.33,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Banner Thunderbird Medical Center,Banner Health,52084.16,23794.21,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Chandler Regional Medical Center,Dignity Health (CommonSpirit),37528.50,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),39129.43,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),39129.43,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Deer Valley Medical Center,HonorHealth,23862.40,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Four Peaks Medical Center,HonorHealth,27321.42,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth John C. Lincoln Medical Center,HonorHealth,24611.99,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,24184.31,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Scottsdale Shea Medical Center,HonorHealth,23650.24,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,24566.51,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Sonoran Crossing Medical Center,HonorHealth,23861.80,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,HonorHealth Tempe Medical Center,HonorHealth,27038.86,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Mayo Clinic Hospital,Mayo Clinic,50280.71,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),37528.50,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Phoenix Children's Hospital,Phoenix Children's,45312.34,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),57926.00,,
+Hip or knee replacement,Hip or knee replacement (major lower-extremity joint) without major complications,MS-DRG,470,Valleywise Health Medical Center,Valleywise Health,27443.86,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Abrazo Arizona Heart Hospital,Abrazo (Tenet),2988.25,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Abrazo Arrowhead Campus,Abrazo (Tenet),2650.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Abrazo Cave Creek Hospital,Abrazo (Tenet),2650.75,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Abrazo Central Campus,Abrazo (Tenet),3372.25,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Abrazo West Campus,Abrazo (Tenet),2372.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner - University Medical Center Phoenix,Banner Health,6379.81,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Baywood Medical Center,Banner Health,6379.81,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Del E. Webb Medical Center,Banner Health,5760.96,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Desert Medical Center,Banner Health,6070.39,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Estrella Medical Center,Banner Health,6070.39,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Gateway Medical Center,Banner Health,5760.96,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Ocotillo Medical Center,Banner Health,6379.81,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Banner Thunderbird Medical Center,Banner Health,6070.39,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Chandler Regional Medical Center,Dignity Health (CommonSpirit),4338.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),3692.50,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),3692.50,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Deer Valley Medical Center,HonorHealth,4957.92,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Four Peaks Medical Center,HonorHealth,5038.93,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth John C. Lincoln Medical Center,HonorHealth,4957.92,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,4957.92,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Scottsdale Shea Medical Center,HonorHealth,4957.92,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,5038.93,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Sonoran Crossing Medical Center,HonorHealth,5038.93,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,HonorHealth Tempe Medical Center,HonorHealth,5038.93,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),4338.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Phoenix Children's Hospital,Phoenix Children's,8967.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),5552.00,,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Valleywise Health Medical Center,Valleywise Health,3517.00,4015.22,
+Knee arthroscopy,Knee arthroscopy with cartilage (meniscus) removal,CPT,29881,Wickenburg Community Hospital,independent,6381.44,18932.23,29126.51
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Abrazo Arizona Heart Hospital,Abrazo (Tenet),12.05,605.25,807.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Abrazo Arrowhead Campus,Abrazo (Tenet),12.05,605.25,807.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Abrazo Cave Creek Hospital,Abrazo (Tenet),12.05,,
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Abrazo Central Campus,Abrazo (Tenet),12.05,,
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Abrazo West Campus,Abrazo (Tenet),12.05,,
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner - University Medical Center Phoenix,Banner Health,49.29,19.20,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Baywood Medical Center,Banner Health,49.29,15.24,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Boswell Medical Center,Banner Health,41.44,18.12,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Del E. Webb Medical Center,Banner Health,41.44,18.48,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Desert Medical Center,Banner Health,50.09,18.00,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Estrella Medical Center,Banner Health,50.09,18.96,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Gateway Medical Center,Banner Health,51.02,19.92,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Heart Hospital,Banner Health,45.52,10.08,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Ocotillo Medical Center,Banner Health,47.84,23.52,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Banner Thunderbird Medical Center,Banner Health,50.09,18.96,120.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Chandler Regional Medical Center,Dignity Health (CommonSpirit),44.00,97.43,351.28
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),57.56,68.33,366.50
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),57.56,82.89,366.50
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Deer Valley Medical Center,HonorHealth,33.61,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Four Peaks Medical Center,HonorHealth,34.59,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth John C. Lincoln Medical Center,HonorHealth,33.61,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,33.61,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Scottsdale Shea Medical Center,HonorHealth,33.61,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,28.52,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Sonoran Crossing Medical Center,HonorHealth,28.52,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,HonorHealth Tempe Medical Center,HonorHealth,28.52,426.00,426.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Mayo Clinic Hospital,Mayo Clinic,90.90,75.75,101.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),37.41,13.83,53.56
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Phoenix Children's Hospital,Phoenix Children's,81.60,,204.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),48.03,184.31,490.50
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Valleywise Health Medical Center,Valleywise Health,16.07,15.40,220.00
+Lipid panel,Lipid panel (cholesterol and triglycerides),CPT,80061,Wickenburg Community Hospital,independent,49.04,191.75,295.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Abrazo Arizona Heart Hospital,Abrazo (Tenet),230.13,8920.50,11894.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Abrazo Arrowhead Campus,Abrazo (Tenet),230.13,8920.50,11894.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Abrazo Cave Creek Hospital,Abrazo (Tenet),230.13,,
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Abrazo Central Campus,Abrazo (Tenet),230.13,,
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Abrazo West Campus,Abrazo (Tenet),230.13,,
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner - University Medical Center Phoenix,Banner Health,841.16,281.23,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Baywood Medical Center,Banner Health,803.47,246.08,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Boswell Medical Center,Banner Health,613.49,226.55,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Del E. Webb Medical Center,Banner Health,613.49,244.12,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Desert Medical Center,Banner Health,841.16,371.07,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Estrella Medical Center,Banner Health,784.34,249.98,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Gateway Medical Center,Banner Health,803.47,316.39,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Heart Hospital,Banner Health,673.78,517.21,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Ocotillo Medical Center,Banner Health,784.34,279.28,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Banner Thunderbird Medical Center,Banner Health,841.16,339.82,1953.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Chandler Regional Medical Center,Dignity Health (CommonSpirit),1715.50,,
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Deer Valley Medical Center,HonorHealth,373.36,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Four Peaks Medical Center,HonorHealth,380.18,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth John C. Lincoln Medical Center,HonorHealth,373.36,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,373.36,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Scottsdale Shea Medical Center,HonorHealth,373.36,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,367.45,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Sonoran Crossing Medical Center,HonorHealth,367.45,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,HonorHealth Tempe Medical Center,HonorHealth,367.45,5484.00,5484.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Mayo Clinic Hospital,Mayo Clinic,1733.40,1444.50,1926.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),1593.00,909.69,3524.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Phoenix Children's Hospital,Phoenix Children's,2143.68,,3080.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),1711.57,1752.45,4664.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Valleywise Health Medical Center,Valleywise Health,486.89,292.80,3200.00
+Lower-back MRI,MRI of lower spine (lumbar),CPT,72148,Wickenburg Community Hospital,independent,691.39,3077.75,4735.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Abrazo Arizona Heart Hospital,Abrazo (Tenet),230.00,,
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Abrazo Arrowhead Campus,Abrazo (Tenet),230.00,939.00,1252.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Abrazo Cave Creek Hospital,Abrazo (Tenet),230.00,,
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Abrazo Central Campus,Abrazo (Tenet),130.20,,
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Abrazo West Campus,Abrazo (Tenet),230.00,,
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Banner - University Medical Center Phoenix,Banner Health,355.25,309.65,563.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Banner Baywood Medical Center,Banner Health,355.25,218.44,563.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Banner Del E. Webb Medical Center,Banner Health,305.68,180.16,563.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Banner Gateway Medical Center,Banner Health,355.25,292.76,563.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Chandler Regional Medical Center,Dignity Health (CommonSpirit),275.35,188.60,680.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Deer Valley Medical Center,HonorHealth,288.11,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Four Peaks Medical Center,HonorHealth,285.36,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth John C. Lincoln Medical Center,HonorHealth,288.11,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,288.11,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Scottsdale Shea Medical Center,HonorHealth,288.11,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,255.87,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Sonoran Crossing Medical Center,HonorHealth,255.87,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,HonorHealth Tempe Medical Center,HonorHealth,255.87,725.00,725.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),271.08,175.54,680.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Phoenix Children's Hospital,Phoenix Children's,320.74,,
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),286.50,174.53,464.50
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Valleywise Health Medical Center,Valleywise Health,215.11,198.19,580.00
+Screening mammogram,"Mammogram, screening, both breasts",CPT,77067,Wickenburg Community Hospital,independent,363.68,333.45,513.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Abrazo Arizona Heart Hospital,Abrazo (Tenet),1321.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Abrazo Arrowhead Campus,Abrazo (Tenet),1346.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Abrazo Cave Creek Hospital,Abrazo (Tenet),1549.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Abrazo Central Campus,Abrazo (Tenet),1321.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Abrazo West Campus,Abrazo (Tenet),1550.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner - University Medical Center Phoenix,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Baywood Medical Center,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Boswell Medical Center,Banner Health,2756.26,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Del E. Webb Medical Center,Banner Health,2756.26,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Desert Medical Center,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Estrella Medical Center,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Gateway Medical Center,Banner Health,2764.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Ocotillo Medical Center,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Banner Thunderbird Medical Center,Banner Health,3384.17,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Chandler Regional Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),2401.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),2401.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Deer Valley Medical Center,HonorHealth,2050.00,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Four Peaks Medical Center,HonorHealth,2164.50,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth John C. Lincoln Medical Center,HonorHealth,2050.00,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,2050.00,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Scottsdale Shea Medical Center,HonorHealth,2050.00,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,2164.50,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Sonoran Crossing Medical Center,HonorHealth,2164.50,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,HonorHealth Tempe Medical Center,HonorHealth,2164.50,2407.00,2407.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Mayo Clinic Hospital,Mayo Clinic,3362.40,2802.00,3736.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),3020.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Phoenix Children's Hospital,Phoenix Children's,2332.80,,2916.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),3618.00,,
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Valleywise Health Medical Center,Valleywise Health,1588.00,1113.00,2270.00
+Upper GI endoscopy,Upper GI endoscopy with biopsy,CPT,43239,Wickenburg Community Hospital,independent,3261.52,9483.71,14590.32
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Abrazo Arizona Heart Hospital,Abrazo (Tenet),7309.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Abrazo Arrowhead Campus,Abrazo (Tenet),7309.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Abrazo Cave Creek Hospital,Abrazo (Tenet),7016.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Abrazo Central Campus,Abrazo (Tenet),6805.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Abrazo West Campus,Abrazo (Tenet),7309.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner - University Medical Center Phoenix,Banner Health,10961.28,10403.39,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Baywood Medical Center,Banner Health,8158.02,6714.00,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Boswell Medical Center,Banner Health,8102.61,6822.96,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Del E. Webb Medical Center,Banner Health,8166.46,6855.31,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Desert Medical Center,Banner Health,9547.02,9119.08,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Estrella Medical Center,Banner Health,10407.75,8516.58,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Gateway Medical Center,Banner Health,9181.57,9642.93,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Heart Hospital,Banner Health,7599.95,7175.16,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Ocotillo Medical Center,Banner Health,8644.86,7371.69,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Banner Thunderbird Medical Center,Banner Health,9581.55,8268.55,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Chandler Regional Medical Center,Dignity Health (CommonSpirit),12993.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Dignity Health - Arizona General Hospital Laveen,Dignity Health (CommonSpirit),7436.58,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Dignity Health - Arizona General Hospital Mesa,Dignity Health (CommonSpirit),7436.58,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Deer Valley Medical Center,HonorHealth,8227.81,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Four Peaks Medical Center,HonorHealth,9403.20,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth John C. Lincoln Medical Center,HonorHealth,8583.65,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Scottsdale Osborn Medical Center,HonorHealth,8239.22,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Scottsdale Shea Medical Center,HonorHealth,7822.60,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Scottsdale Thompson Peak Medical Center,HonorHealth,8203.71,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Sonoran Crossing Medical Center,HonorHealth,8437.18,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,HonorHealth Tempe Medical Center,HonorHealth,11544.60,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Mercy Gilbert Medical Center,Dignity Health (CommonSpirit),12993.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Phoenix Children's Hospital,Phoenix Children's,12137.38,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,St. Joseph's Hospital and Medical Center,Dignity Health (CommonSpirit),13139.00,,
+Vaginal birth,"Vaginal delivery without sterilization or D&C, without complications",MS-DRG,807,Valleywise Health Medical Center,Valleywise Health,8459.86,,

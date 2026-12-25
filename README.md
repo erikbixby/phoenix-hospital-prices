@@ -31,6 +31,7 @@ them 21.5 GB on its own) are not here; `src/download.py` fetches them again from
 | `spotcheck/` | 32 figures looked up one at a time in the raw files: 20 across the hospitals and 12 at Mayo, each set drawn at random plus the rows behind the page's sharpest claims (`REPORT.md`). |
 | `analysis/first_look.py` | The analysis: filters to facility, commercial, no-modifier rows, applies the placeholder and implausible-price rules, writes one row per hospital and procedure. |
 | `public/build.py` | Builds the page from the analysis: chart data, downloads, the filled-in HTML, and the share image. It also checks the page's qualitative claims against the data and stops if one no longer holds. |
+| `medicare/` | A second story built on this data: what Medicare pays in Phoenix by setting, and each hospital's commercial rate as a multiple of Medicare's (https://erikbixby.com/medicare-prices/). Its own pipeline, independent checker, tests and README. It reads a frozen 2026-12-25 copy of this story's figures, so the monthly refresh doesn't change it. |
 
 ## Run it
 

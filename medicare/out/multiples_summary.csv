@@ -1,0 +1,58 @@
+level,key,n_pairs,median_multiple,min_multiple,max_multiple,n_below_1,rank
+overall,all,448,2.1300,0.5909,31.9602,56,
+group,imaging,139,2.8971,0.9039,12.8990,15,
+group,labs,120,2.8738,0.8995,31.9602,20,
+group,scopes,87,2.2365,1.0345,3.7383,0,
+group,surgery,102,1.3890,0.5909,2.8718,21,
+code,70450,30,3.4745,0.9768,12.8990,5,
+code,72148,28,2.1609,0.9039,6.8081,5,
+code,74177,30,2.8992,0.9888,5.1397,5,
+code,76700,30,2.7623,1.2063,7.1414,0,
+code,77067,21,3.1176,1.4742,4.0223,0,
+code,80048,30,2.7701,0.8995,20.4255,5,
+code,80053,30,2.7689,0.8996,31.9602,5,
+code,80061,30,2.9444,0.8999,6.7886,5,
+code,85025,30,2.7683,0.8996,4.2986,5,
+code,43239,29,2.4808,1.3649,3.7383,0,
+code,45378,29,2.4195,1.3312,3.6459,0,
+code,45380,29,1.8803,1.0345,2.9412,0,
+code,47562,28,1.1294,0.5909,1.5645,7,
+code,49505,28,1.2717,0.6208,1.6699,9,
+code,29881,27,1.4200,0.6794,1.8272,5,
+code,66984,19,1.5200,1.2233,2.8718,0,
+hospital,Abrazo Arrowhead Campus,16,0.9403,0.6978,2.6042,10,1
+hospital,Abrazo Cave Creek Hospital,16,0.9403,0.7591,2.6042,10,2
+hospital,Abrazo West Campus,16,0.9403,0.6208,2.6042,10,3
+hospital,Abrazo Arizona Heart Hospital,16,0.9422,0.7821,2.6042,10,4
+hospital,Abrazo Central Campus,16,0.9713,0.8827,1.6557,10,5
+hospital,Valleywise Health Medical Center,16,1.4309,0.9205,2.4356,1,6
+hospital,HonorHealth Scottsdale Thompson Peak Medical Center,16,1.6543,1.1699,2.8971,0,7
+hospital,HonorHealth Sonoran Crossing Medical Center,16,1.6543,1.1699,2.8971,0,8
+hospital,HonorHealth Tempe Medical Center,16,1.6543,1.1699,2.8971,0,9
+hospital,HonorHealth Deer Valley Medical Center,16,1.6562,1.0933,3.2621,0,10
+hospital,HonorHealth John C. Lincoln Medical Center,16,1.6562,1.0933,3.2621,0,11
+hospital,HonorHealth Scottsdale Osborn Medical Center,16,1.6562,1.0933,3.2621,0,12
+hospital,HonorHealth Scottsdale Shea Medical Center,16,1.6562,1.0933,3.2621,0,13
+hospital,HonorHealth Four Peaks Medical Center,16,1.8132,1.1580,3.2310,0,14
+hospital,Mercy Gilbert Medical Center,16,2.5961,1.0101,8.3902,0,15
+hospital,Banner Boswell Medical Center,13,2.8479,1.4822,3.4745,0,16
+hospital,Banner Del E. Webb Medical Center,15,2.8479,1.4822,3.4745,0,17
+hospital,Chandler Regional Medical Center,16,3.1047,0.9546,8.9818,1,18
+hospital,Banner Gateway Medical Center,15,3.1557,1.5100,4.0223,0,19
+hospital,Banner Heart Hospital,8,3.2449,2.6463,3.4878,0,20
+hospital,Dignity Health - Arizona General Hospital Laveen,14,3.2900,0.5909,11.0614,2,21
+hospital,Dignity Health - Arizona General Hospital Mesa,14,3.2900,0.5909,11.0614,2,22
+hospital,St. Joseph's Hospital and Medical Center,16,3.4165,1.3579,12.8990,0,23
+hospital,Banner Desert Medical Center,14,3.4445,1.5351,3.7409,0,24
+hospital,Banner Estrella Medical Center,14,3.4445,1.5351,3.7409,0,25
+hospital,Banner Ocotillo Medical Center,14,3.4445,1.5100,3.7369,0,26
+hospital,Banner Thunderbird Medical Center,14,3.4445,1.5351,3.7409,0,27
+hospital,Banner - University Medical Center Phoenix,15,3.4645,1.5100,4.0223,0,28
+hospital,Banner Baywood Medical Center,15,3.4929,1.5100,4.0223,0,29
+hospital,Mayo Clinic Hospital,11,5.2116,2.9412,31.9602,0,30
+system,Abrazo (Tenet),80,0.9713,0.6208,2.6042,50,1
+system,Valleywise Health,16,1.4309,0.9205,2.4356,1,2
+system,HonorHealth,128,1.6951,1.0933,3.2621,0,3
+system,Dignity Health (CommonSpirit),76,3.1037,0.5909,12.8990,5,4
+system,Banner Health,137,3.1841,1.4822,4.0223,0,5
+system,Mayo Clinic,11,5.2116,2.9412,31.9602,0,6

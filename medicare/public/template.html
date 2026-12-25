@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phoenix hospital prices vs Medicare: {{N_HOSPITALS}} hospitals, {{N_CODES}} procedures | Erik Bixby</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="canonical" href="https://erikbixby.com/medicare-prices/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://erikbixby.com/medicare-prices/">
+<meta property="og:title" content="{{HEADLINE}}">
+<meta property="og:description" content="{{OG_DESCRIPTION}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{OG_IMAGE_ALT}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{HEADLINE}}">
+<meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23173a34'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23f6f1e7' text-anchor='middle'%3EEB%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --ink: #1c211f;
+    --muted: #5d6661;
+    --rule: #d9d1c0;
+    --accent: #1f5c50;
+    --card: #fffdf8;
+    /* chart roles: procedure groups use the hospital page's first four validated categorical colors */
+    --sys-1: #257de0; --sys-2: #f47230; --sys-3: #00b894; --sys-4: #f2a600;
+    --grid: #e6dfd0;
+    --warn: #8a5300;
+    --flag: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121715;
+      --ink: #ece7db;
+      --muted: #9aa49e;
+      --rule: #2a322f;
+      --accent: #7fcbb7;
+      --card: #181e1c;
+      --sys-1: #338ced; --sys-2: #e76624; --sys-3: #00a888; --sys-4: #d28e05;
+      --grid: #26302c;
+      --warn: #f2b55c;
+      --flag: #ff8a80;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+  header .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .name { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 700; letter-spacing: 0.01em; }
+  .name a { color: inherit; text-decoration: none; }
+  .tag { color: var(--muted); font-size: 0.875rem; display: flex; flex-direction: column; text-align: right; line-height: 1.35; }
+  @media (max-width: 34rem) { .tag { text-align: left; } }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.12;
+    font-weight: 700;
+    margin: 4rem 0 1.5rem;
+    text-wrap: balance;
+  }
+  .lede { font-size: 1.2rem; margin: 0 0 1.25rem; }
+  a { color: var(--accent); text-underline-offset: 0.18em; }
+  a:active { opacity: 0.75; }
+  .cta {
+    display: inline-block;
+    margin: 1.5rem 0 0;
+    padding: 0.8rem 1.4rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.4rem;
+  }
+  .cta:hover, .cta:focus-visible { filter: brightness(1.1); }
+  .cta:active { filter: brightness(0.92); transform: translateY(1px); }
+  .section { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 4rem 0 1rem; text-wrap: balance; }
+  .fine { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  .closing { margin: 0 0 4rem; }
+  footer { padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.875rem; }
+  .foot { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
+  html, body { overflow-x: clip; }
+
+  /* ---- story ---- */
+  .byline { color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem; }
+  .byline span + span::before { content: "\00b7"; margin: 0 0.5rem; }
+  .findings p { margin: 0 0 1.1rem; }
+  .findings strong { font-family: Georgia, "Times New Roman", serif; }
+  .caveats, .method-list, .basics { padding-left: 1.2rem; margin: 0 0 1rem; }
+  .caveats li, .method-list li, .basics li { margin: 0 0 0.6rem; }
+  .basics-box { background: var(--card); border: 1px solid var(--rule); border-radius: 0.6rem; padding: 1rem 1.2rem 0.4rem; margin: 1.5rem 0; }
+  .basics-box h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; margin: 0 0 0.6rem; }
+  .downloads { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.6rem; }
+  .downloads li { background: var(--card); border: 1px solid var(--rule); border-radius: 0.6rem; padding: 0.9rem 1.2rem; }
+  .downloads a { font-weight: 600; }
+  .downloads span { display: block; color: var(--muted); font-size: 0.9rem; }
+
+  /* figures break out of the text column, up to 74rem; on a phone they are the column */
+  .fig {
+    margin: 2.5rem calc(50% - min(37rem, 50vw - 1.25rem));
+    background: var(--card); border: 1px solid var(--rule); border-radius: 0.6rem;
+    padding: 1.25rem 1.4rem; min-width: 0;
+    display: flex; flex-direction: column; gap: 0.85rem;
+  }
+  @media (max-width: 34rem) { .fig { padding: 1rem 0.9rem; } }
+  .fig h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; margin: 0; line-height: 1.25; text-wrap: balance; }
+  .fig p { margin: 0; max-width: 46rem; }
+  .cap { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+  .row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center; }
+  .ctl-label { font-size: 0.85rem; color: var(--muted); }
+  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 0.4rem; overflow: hidden; flex-wrap: wrap; }
+  .seg button {
+    font: inherit; font-size: 0.85rem; background: var(--card); color: var(--ink);
+    border: 0; padding: 0.3rem 0.75rem; cursor: pointer; line-height: 1.4;
+  }
+  .seg button + button { border-left: 1px solid var(--rule); }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  .fig button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; font-size: 0.85rem; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .tickmark { width: 3px; height: 13px; background: var(--ink); display: inline-block; border-radius: 1px; }
+
+  .chart { position: relative; width: 100%; min-width: 0; }
+  .chart svg { display: block; width: 100%; overflow: visible; font-family: inherit; }
+  .chart text { fill: var(--muted); font-size: 12px; }
+  .chart .lab { fill: var(--ink); font-size: 13px; paint-order: stroke; stroke: var(--card); stroke-width: 4px; stroke-linejoin: round; }
+  .chart .med { fill: var(--ink); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .chart .gridline { stroke: var(--grid); }
+  .chart .one { stroke: var(--ink); stroke-dasharray: 4 3; }
+  .chart .rowline { stroke: var(--grid); }
+  .chart .medmark { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+  .chart circle { stroke: var(--card); stroke-width: 1; }
+  .chart .status { color: var(--muted); font-size: 0.9rem; padding: 1rem 0; }
+  .tip { position: absolute; pointer-events: none; background: var(--card); border: 1px solid var(--rule);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); border-radius: 0.4rem; padding: 0.5rem 0.65rem; font-size: 0.82rem;
+    line-height: 1.45; min-width: 170px; max-width: 280px; z-index: 3; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .tip b { font-weight: 600; }
+  .hit { cursor: pointer; }
+
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.score { border-collapse: collapse; width: 100%; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+  .score th, .score td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .score thead th { font-weight: 600; color: var(--muted); vertical-align: bottom; }
+  .score tbody th { font-weight: 400; }
+  .score tbody th.grp { font-weight: 600; color: var(--muted); padding-top: 0.9rem; }
+  .score .num { text-align: right; white-space: nowrap; }
+  .score .pt { display: block; color: var(--muted); font-size: 0.78rem; }
+  .score .note { min-width: 12rem; color: var(--muted); }
+  .score .hi { font-weight: 600; }
+  details.more { font-size: 0.9rem; }
+  details.more summary { cursor: pointer; color: var(--accent); }
+</style>
+<script type="application/ld+json">
+{{JSONLD_HTML}}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="name"><a href="/">Erik Bixby</a></span>
+    <span class="tag"><span>Veteran-owned, in Phoenix, Arizona</span><span>Working with clients remotely</span></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+  <h1>{{HEADLINE}}</h1>
+
+  <p class="lede">{{LEDE}}</p>
+
+  <p>Medicare publishes what it pays for every service, down to the city and the kind of building. This page lines
+  those rates up against what commercial insurers pay {{N_HOSPITALS}} Phoenix-area hospitals, from the hospitals’ own
+  price files, for {{N_CODES}} common outpatient procedures.</p>
+
+  <p class="byline"><span>By Erik Bixby</span><span>Medicare rates for calendar year 2026 (CMS files dated {{CMS_FILES_DATED}})</span><span>{{PUBLISHED_LINE}}</span></p>
+
+  <section class="basics-box" aria-labelledby="h-basics">
+    <h2 id="h-basics">Three things to know first</h2>
+    <ul class="basics">
+      <li><strong>Medicare’s rates are set by law, not negotiated.</strong> Congress writes the formulas and Medicare
+      publishes the results every year: one outpatient rate for nearly every hospital in a metro area, adjusted for
+      local wages.</li>
+      <li><strong>Medicare patients don’t pay these totals.</strong> Medicare pays most of it; the patient owes a share,
+      usually 20% (after the yearly deductible). Each Medicare figure below shows that share too.</li>
+      <li><strong>Commercial plans pay hospitals their own negotiated rates.</strong> Those are the hospitals’
+      prices from <a href="/hospital-prices/">Phoenix hospital prices compared</a>, and how far they sit above
+      Medicare is the first finding.</li>
+    </ul>
+  </section>
+
+  <h2 class="section">What the files show</h2>
+  <div class="findings">
+    <p><strong>Commercial insurers pay Phoenix hospitals about {{OVERALL_X}} times Medicare.</strong> Across
+    {{N_PAIRS}} hospital-and-procedure pairs, the typical (median) commercial rate is {{OVERALL_X}} times what Medicare
+    pays that same hospital for the same procedure. {{GROUP_SENTENCE}}</p>
+
+    <p><strong>It depends heavily on the hospital.</strong> {{HOSP_SPREAD_SENTENCE}} {{BELOW_SENTENCE}}
+    {{MAYO_SENTENCE}}</p>
+
+    <p><strong>Medicare itself pays a hospital more than a doctor’s office or a surgery center.</strong>
+    {{SETTING_SENTENCE}} {{PATIENT_SENTENCE}}</p>
+  </div>
+
+  <section class="fig" id="multiples" aria-labelledby="h-mult">
+    <h2 id="h-mult">What insurers pay each hospital, as a multiple of Medicare</h2>
+    <p class="cap">Each dot is one procedure at one hospital: the typical commercial rate divided by what Medicare pays
+    that hospital for it. The dashed line is Medicare (1×); left of it, insurers pay less than Medicare. The dark tick
+    and the number on the right are the hospital’s median across its procedures. Hover or tap a dot for the dollars.</p>
+    <div class="row">
+      <span class="ctl-label" id="l-sort">Sort</span>
+      <div class="seg" data-group="sort" role="group" aria-labelledby="l-sort">
+        <button type="button" data-val="median" aria-pressed="true">By median</button><button type="button" data-val="system" aria-pressed="false">By system</button><button type="button" data-val="name" aria-pressed="false">A–Z</button>
+      </div>
+      <span class="ctl-label" id="l-show">Show</span>
+      <div class="seg" data-group="show" role="group" aria-labelledby="l-show">
+        <button type="button" data-val="all" aria-pressed="true">All</button><button type="button" data-val="imaging" aria-pressed="false">Imaging</button><button type="button" data-val="labs" aria-pressed="false">Lab tests</button><button type="button" data-val="scopes" aria-pressed="false">Scopes</button><button type="button" data-val="surgery" aria-pressed="false">Surgery</button>
+      </div>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="dots"><p class="status">Loading the chart…</p></div>
+    <p class="cap">Log scale: each step to the right doubles the multiple. Phoenix Children’s Hospital is left out
+    (Medicare is no benchmark for children); its multiples are in the download.</p>
+    <details class="more">
+      <summary>The same numbers as a table</summary>
+      <div class="tablewrap">
+        <table class="score">
+          <thead><tr><th scope="col">Hospital</th><th scope="col">System</th><th scope="col" class="num">Median multiple</th>
+          <th scope="col" class="num">Lowest</th><th scope="col" class="num">Highest</th><th scope="col" class="num">Procedures</th>
+          <th scope="col" class="num">Below Medicare</th></tr></thead>
+          <tbody>
+{{HOSPITAL_ROWS_HTML}}
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <noscript><p class="cap">The interactive chart needs JavaScript. The table above and the downloads under “How it was made” have the same numbers.</p></noscript>
+  </section>
+
+  <section class="fig" id="by-setting" aria-labelledby="h-setting">
+    <h2 id="h-setting">What Medicare pays in Phoenix, by where you have it done</h2>
+    <p class="cap">Medicare’s 2026 Phoenix rates. Each figure is the whole payment for the visit: the facility’s fee
+    plus the doctor’s fee (in an office, one fee covers both). Underneath, in gray: the patient’s share, 20% of the
+    Medicare amount except where noted. A dash means Medicare doesn’t pay for it in that setting.</p>
+    <div class="tablewrap">
+      <table class="score">
+        <thead><tr><th scope="col">Procedure</th><th scope="col" class="num">Doctor’s office</th>
+        <th scope="col" class="num">Surgery center</th><th scope="col" class="num">Hospital outpatient</th>
+        <th scope="col" class="num">Hospital ÷ cheapest</th></tr></thead>
+        <tbody>
+{{SETTING_ROWS_HTML}}
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">{{SETTING_NOTES}}</p>
+  </section>
+
+  <h2 class="section">What these numbers are, and aren’t</h2>
+  <ul class="caveats">
+    <li><strong>Nothing here is what any one person will be billed.</strong> Plans, deductibles, supplemental
+    coverage and the details of each visit change the bill. These are the published rates for calendar year 2026.</li>
+    <li><strong>Diagnostic codes, not screening.</strong> The colonoscopies are diagnostic codes, so the 20% applies;
+    a screening colonoscopy has no coinsurance. The mammogram code is the screening one, which has none either, so
+    its patient share shows as $0. Clinical lab tests have no coinsurance under Medicare.</li>
+    <li><strong>Other bills aren’t included.</strong> Anesthesia, pathology (the lab that reads a biopsy) and any
+    other separate bills come on top, in every setting.</li>
+    <li><strong>Surgery multiples may read low; imaging is the cleanest comparison.</strong> Medicare’s hospital rate
+    for a surgery bundles the whole visit (supplies, drugs, recovery), while some commercial rates in the hospitals’
+    files may cover only one line of the bill. A scan is a single, well-defined service on both sides.</li>
+    <li><strong>The multiples compare facility fees only.</strong> The doctor’s fee is left out on both sides: the
+    commercial figures are the hospitals’ own charges, so Medicare’s side is its payment to the hospital alone.</li>
+    <li><strong>Scopes are seldom done in an office.</strong> Medicare publishes an office rate for them, but most are
+    done in a surgery center or a hospital.</li>
+    <li><strong>Phoenix Children’s is left out of the findings.</strong> It’s a pediatric hospital, and Medicare is
+    no benchmark for children: its multiples run up to {{PCH_MAX_X}} times. They’re in the download, marked
+    “pediatric”.</li>
+    <li><strong>The commercial figures carry the hospital page’s limits.</strong> Each is the median across a
+    hospital’s commercial plans, as the hospital posted it; how they were built, and what they leave out, is on
+    <a href="/hospital-prices/">the hospital prices page</a>. {{HOSPITAL_CAVEAT_SENTENCE}}</li>
+    <li><strong>{{WICKENBURG_TITLE}}</strong> {{WICKENBURG_SENTENCE}}</li>
+  </ul>
+
+  <h2 class="section">How it was made</h2>
+  <p>Every Medicare figure comes from CMS’s own 2026 payment files: the
+  <a href="https://www.cms.gov/medicare/payment/fee-schedules/physician">Physician Fee Schedule</a> (relative value
+  units, Arizona’s cost indices and the {{CF}} conversion factor), the hospital outpatient
+  <a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates">Addendum B</a>,
+  the <a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc/asc-payment-rates-addenda">surgery
+  center addenda</a>, the <a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs/files">Clinical
+  Laboratory Fee Schedule</a> and the 2026 wage indexes, all as of October 2026.</p>
+  <ul class="method-list">
+    <li><strong>The formulas, in words.</strong> A doctor’s-office or doctor’s fee is each part of the service’s
+    relative value (work, practice cost, malpractice) times Arizona’s index for it, times the conversion factor. A
+    hospital’s outpatient rate is the national rate with 60% of it scaled by the hospital’s wage index
+    ({{WI_HOSPITAL}} for every Phoenix hospital in 2026); a surgery center’s, 50% scaled by the Phoenix surgery-center
+    wage index ({{WI_ASC}}). The hospital copay is scaled the same way and capped at the {{DEDUCTIBLE}} inpatient
+    deductible.</li>
+    <li><strong>Computed twice.</strong> A second script, written separately from the first from the same written
+    rules, recomputed every Medicare figure and every multiple.</li>
+    <li><strong>Checked at the source.</strong> {{SPOT_N_MATCH}} of {{SPOT_N}} of the doctor’s-fee and surgery-center
+    figures matched, to the cent, the fee schedules published by Noridian, the contractor that pays Arizona’s Medicare
+    claims, or the data behind CMS’s fee schedule look-up tool.</li>
+    <li><strong>Built the way I work for clients.</strong> AI agents did the downloading, parsing and arithmetic;
+    the rules were set and the results checked at every step, as on <a href="/hospital-prices/">the hospital prices
+    page</a> (<a href="/hospital-prices-case-study.html">how that one was built and checked</a>).</li>
+  </ul>
+  <p>All of it is open: <a href="https://github.com/erikbixby/phoenix-hospital-prices/tree/main/medicare">the code</a>,
+  the independent checker and the results are on GitHub, next to the hospital code, so you can rerun it or check my work.</p>
+  <ul class="downloads">
+    <li><a href="/medicare-prices/data/commercial-vs-medicare.csv" download>Commercial vs Medicare (CSV, {{MULT_KB}})</a>
+    <span>{{MULT_ROWS}} rows, one per hospital and procedure: the commercial rate, Medicare’s rate at that hospital,
+    the wage index used and the multiple. Phoenix Children’s and Wickenburg included, marked “pediatric” and
+    “critical_access”.</span></li>
+    <li><a href="/medicare-prices/data/medicare-by-setting.csv" download>Medicare by setting (CSV, {{SETTING_KB}})</a>
+    <span>{{SETTING_ROWS}} rows, one per procedure, with every part of each figure: fee schedule amounts, national
+    rates, wage indexes, copays and the patient’s share.</span></li>
+  </ul>
+  <p>The data is yours to reuse, commercially too, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.
+  Credit “Erik Bixby, erikbixby.com”.</p>
+  </article>
+
+  <h2 class="section">Your business has data like this</h2>
+  <p>Medicare publishes every one of these rates, and hardly anyone reads the files. Your business has its own
+  version: the invoices, the quotes, the job history, the export from the system you’ve used for a decade. An
+  afternoon with it can show you what nobody has had time to look for: the customers you’re underpricing, the jobs
+  that always run long, the report somebody rebuilds by hand every week.</p>
+  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself.</p>
+
+  <a class="cta" href="https://cal.com/erikbixby/intro" data-cal-link="erikbixby/intro" data-cal-namespace="intro" data-cal-config='{"layout":"month_view"}'>Tell me about your data</a>
+  <p class="fine closing">A free 20-minute call, booked right here. Or write to <a href="mailto:hello@erikbixby.com?subject=Our%20data">hello@erikbixby.com</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap foot"><span>© 2026 Erik Bixby</span><a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a><a href="/privacy.html">Privacy</a></div>
+</footer>
+<script>
+const DATA = {{CHART_DATA_JSON}};
+/*CHARTS*/
+</script>
+<script>
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", "intro", { origin: "https://app.cal.com" });
+  // The buttons are ordinary links to the booking page. Once Cal.com's script has loaded they open the
+  // popup instead; if it is blocked or slow, the link still works.
+  const calScript = document.head.querySelector('script[src$="/embed/embed.js"]');
+  if (calScript) calScript.addEventListener("load", () => { window.calReady = true; });
+  document.addEventListener("click", (e) => {
+    if (window.calReady && e.target.closest("[data-cal-link]")) e.preventDefault();
+  });
+  Cal.ns.intro("ui", { hideEventTypeDetails: false, layout: "month_view", cssVarsPerTheme: { light: { "cal-brand": "#1f5c50" }, dark: { "cal-brand": "#7fcbb7" } } });
+</script>
+</body>
+</html>

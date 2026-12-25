@@ -17,3 +17,14 @@ The code is licensed separately under the MIT License (LICENSE). The underlying 
 hospitals that published them. reference/ holds public data from the Centers for Medicare & Medicaid
 Services (CMS Hospital General Information), which is not covered by this license; reference/SOURCE.md
 also cites the Arizona Department of Health Services hospital list used to build hospitals.csv.
+
+medicare/ (the Medicare comparison, https://erikbixby.com/medicare-prices/) is covered the same way: its
+data files -- medicare/out/, medicare/inputs/, the CSV files in medicare/verify/, and the downloads on
+its page -- and its written report, medicare/verify/summary.md, are licensed CC BY 4.0, with the same
+credit. Its Medicare rates are computed from public data published by the Centers for Medicare &
+Medicaid Services (fee schedules, payment addenda and wage index tables); those CMS files are not in
+this repository and are not covered by this license.
+
+CPT codes and descriptions are copyright of the American Medical Association (CPT is a registered
+trademark of the AMA) and are not covered by this license; this repository uses the codes to identify
+procedures.

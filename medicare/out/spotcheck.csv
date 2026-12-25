@@ -1,0 +1,74 @@
+check,code,modifier,ours,ours_cents,reference,match
+PFS nonfac vs Noridian,70450,(none),103.8788,103.88,103.88,Y
+PFS fac vs Noridian,70450,(none),103.8788,103.88,103.88,Y
+PFS nonfac vs Noridian,70450,26,38.8619,38.86,38.86,Y
+PFS fac vs Noridian,70450,26,38.8619,38.86,38.86,Y
+PFS nonfac vs Noridian,70450,TC,65.0169,65.02,65.02,Y
+PFS fac vs Noridian,70450,TC,65.0169,65.02,65.02,Y
+PFS nonfac vs Noridian,72148,(none),186.8914,186.89,186.89,Y
+PFS fac vs Noridian,72148,(none),186.8914,186.89,186.89,Y
+PFS nonfac vs Noridian,72148,26,67.5383,67.54,67.54,Y
+PFS fac vs Noridian,72148,26,67.5383,67.54,67.54,Y
+PFS nonfac vs Noridian,72148,TC,119.3531,119.35,119.35,Y
+PFS fac vs Noridian,72148,TC,119.3531,119.35,119.35,Y
+PFS nonfac vs Noridian,74177,(none),292.3076,292.31,292.31,Y
+PFS fac vs Noridian,74177,(none),292.3076,292.31,292.31,Y
+PFS nonfac vs Noridian,74177,26,82.6549,82.65,82.65,Y
+PFS fac vs Noridian,74177,26,82.6549,82.65,82.65,Y
+PFS nonfac vs Noridian,74177,TC,209.6528,209.65,209.65,Y
+PFS fac vs Noridian,74177,TC,209.6528,209.65,209.65,Y
+PFS nonfac vs Noridian,76700,(none),111.2814,111.28,111.28,Y
+PFS fac vs Noridian,76700,(none),111.2814,111.28,111.28,Y
+PFS nonfac vs Noridian,76700,26,36.9163,36.92,36.92,Y
+PFS fac vs Noridian,76700,26,36.9163,36.92,36.92,Y
+PFS nonfac vs Noridian,76700,TC,74.3651,74.37,74.37,Y
+PFS fac vs Noridian,76700,TC,74.3651,74.37,74.37,Y
+PFS nonfac vs Noridian,77067,(none),122.9190,122.92,122.92,Y
+PFS fac vs Noridian,77067,(none),122.9190,122.92,122.92,Y
+PFS nonfac vs Noridian,77067,26,34.5990,34.60,34.60,Y
+PFS fac vs Noridian,77067,26,34.5990,34.60,34.60,Y
+PFS nonfac vs Noridian,77067,TC,88.3200,88.32,88.32,Y
+PFS fac vs Noridian,77067,TC,88.3200,88.32,88.32,Y
+PFS nonfac vs Noridian,43239,(none),407.2565,407.26,407.26,Y
+PFS fac vs Noridian,43239,(none),121.1457,121.15,121.15,Y
+ASC amount CBSA 38060 vs Noridian,43239,(none),500.7624,500.76,500.76,Y
+PFS nonfac vs Noridian,45378,(none),368.1223,368.12,368.12,Y
+PFS fac vs Noridian,45378,(none),161.3070,161.31,161.31,Y
+ASC amount CBSA 38060 vs Noridian,45378,(none),513.4764,513.48,513.48,Y
+PFS nonfac vs Noridian,45380,(none),467.0996,467.10,467.10,Y
+PFS fac vs Noridian,45380,(none),174.1920,174.19,174.19,Y
+ASC amount CBSA 38060 vs Noridian,45380,(none),660.5920,660.59,660.59,Y
+PFS fac vs Noridian,47562,(none),612.8491,612.85,612.85,Y
+ASC amount CBSA 38060 vs Noridian,47562,(none),3048.7012,3048.70,3048.70,Y
+PFS fac vs Noridian,49505,(none),492.5764,492.58,492.58,Y
+ASC amount CBSA 38060 vs Noridian,49505,(none),1754.4237,1754.42,1754.42,Y
+PFS fac vs Noridian,29881,(none),501.5315,501.53,501.53,Y
+ASC amount CBSA 38060 vs Noridian,29881,(none),1654.4925,1654.49,1654.49,Y
+PFS fac vs Noridian,66984,(none),453.6477,453.65,453.65,Y
+ASC amount CBSA 38060 vs Noridian,66984,(none),1263.0760,1263.08,1263.08,Y
+PFS nonfac after OPPS cap (70473 cap case) vs Noridian,70473,(none),220.4600,220.46,220.46,Y
+AZ GPCIs equal GPCI2026.csv vs Look-Up Tool backend,-,-,1.0000,1.00,1.00,Y
+PFS nonfac vs Look-Up Tool backend RVUs,45378,(none),368.1223,368.12,368.12,Y
+PFS fac vs Look-Up Tool backend RVUs,45378,(none),161.3070,161.31,161.31,Y
+PFS nonfac vs Look-Up Tool backend RVUs,43239,(none),407.2565,407.26,407.26,Y
+PFS fac vs Look-Up Tool backend RVUs,43239,(none),121.1457,121.15,121.15,Y
+PFS nonfac vs Look-Up Tool backend RVUs,70450,26,38.8619,38.86,38.86,Y
+PFS fac vs Look-Up Tool backend RVUs,70450,26,38.8619,38.86,38.86,Y
+PFS nonfac vs Look-Up Tool backend RVUs,70450,TC,65.0169,65.02,65.02,Y
+PFS fac vs Look-Up Tool backend RVUs,70450,TC,65.0169,65.02,65.02,Y
+PFS nonfac vs Look-Up Tool backend RVUs,70450,(none),103.8788,103.88,103.88,Y
+PFS fac vs Look-Up Tool backend RVUs,70450,(none),103.8788,103.88,103.88,Y
+PFS nonfac vs Look-Up Tool backend RVUs,72148,(none),186.8914,186.89,186.89,Y
+PFS fac vs Look-Up Tool backend RVUs,72148,(none),186.8914,186.89,186.89,Y
+PFS nonfac vs Look-Up Tool backend RVUs,72148,26,67.5383,67.54,67.54,Y
+PFS fac vs Look-Up Tool backend RVUs,72148,26,67.5383,67.54,67.54,Y
+PFS nonfac vs Look-Up Tool backend RVUs,72148,TC,119.3531,119.35,119.35,Y
+PFS fac vs Look-Up Tool backend RVUs,72148,TC,119.3531,119.35,119.35,Y
+PFS nonfac vs Look-Up Tool backend RVUs,66984,(none),453.6477,453.65,453.65,Y
+PFS fac vs Look-Up Tool backend RVUs,66984,(none),453.6477,453.65,453.65,Y
+PFS nonfac vs Look-Up Tool backend RVUs,74177,TC,209.6528,209.65,209.65,Y
+PFS fac vs Look-Up Tool backend RVUs,74177,TC,209.6528,209.65,209.65,Y
+PFS nonfac vs Look-Up Tool backend RVUs,74177,(none),292.3076,292.31,292.31,Y
+PFS fac vs Look-Up Tool backend RVUs,74177,(none),292.3076,292.31,292.31,Y
+PFS nonfac vs Look-Up Tool backend RVUs,74177,26,82.6549,82.65,82.65,Y
+PFS fac vs Look-Up Tool backend RVUs,74177,26,82.6549,82.65,82.65,Y
