@@ -2111,7 +2111,7 @@ UNITED HEALTHCARE,NAVIGATE,UnitedHealthcare,commercial,rule:uhc
 United Healthcare,UHC Core,UnitedHealthcare,commercial,rule:uhc
 United Healthcare,UHC Doctor's Plan,UnitedHealthcare,commercial,rule:uhc
 United Healthcare,UHC Medicare Advantage,UnitedHealthcare,medicare_advantage,rule:uhc
-UNITED HEALTHCARE,UNITED HEALTHCARE APIPA,UnitedHealthcare,commercial,rule:uhc
+UNITED HEALTHCARE,UNITED HEALTHCARE APIPA,UnitedHealthcare,medicaid,manual(2026-12-25): APIPA = UHC AHCCCS plan; rates equal UHC + Molina Medicaid to the cent
 UNITED HEALTHCARE,UNITED HEALTHCARE COMMERCIAL,UnitedHealthcare,commercial,rule:uhc
 UNITED HEALTHCARE,UNITED HEALTHCARE COMPASS,UnitedHealthcare,commercial,rule:uhc
 UNITED HEALTHCARE,UNITED HEALTHCARE EXCHANGE,UnitedHealthcare,commercial,rule:uhc

@@ -626,6 +626,16 @@ OUTCOME_TEXT = {
 }
 
 
+# Corrections to figures already published, shown in the update log (--claim) among the run lines, newest first.
+# Fixed historical text: its figures were checked against the before and after summaries when it was written, and a
+# later price change must not rewrite what a correction said, so they are not re-derived here.
+CORRECTIONS = [
+    ('2026-12-25', 'corrected. One UnitedHealthcare Medicaid plan at the five Abrazo hospitals had been counted as '
+                   'commercial; the typical insurer price for the three scopes there rose 5\u201322%. No headline '
+                   'figure changed.'),
+]
+
+
 def read_runlog(path=RUNLOG):
     """Run records of the monthly refresh job, oldest first (dry runs are never written here)."""
     if not path.exists():
@@ -673,7 +683,9 @@ def add_refresh_claim(page, records=None):
              f'<span>Last checked <time datetime="{last}">{nice_date(last)}</time></span>'
              f'<span>Prices last changed <time datetime="{changed}">{nice_date(changed)}</time></span>'
              '<span><a href="#updates">What changed</a></span></p>')
-    items = '\n'.join(f'    <li>{runlog_line(r)}</li>' for r in sorted(records, key=lambda r: r['checked_on'], reverse=True))
+    entries = [(r['checked_on'], runlog_line(r)) for r in records]
+    entries += [(d, f'<time datetime="{d}">{nice_date(d)}</time>: {html.escape(t, quote=False)}') for d, t in CORRECTIONS]
+    items = '\n'.join(f'    <li>{e}</li>' for _, e in sorted(entries, key=lambda e: e[0], reverse=True))
     log = ('  <h2 class="section" id="updates">Update log</h2>\n'
            '  <p>A scheduled job re-checks every hospital\u2019s price file once a month. When a file changes, its '
            'prices are extracted twice, re-verified against the raw file, and published only after a person reviews '
