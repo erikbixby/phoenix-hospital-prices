@@ -8,9 +8,9 @@ ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),80048,labs,7.6100,,n/a
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),80053,labs,9.5000,,n/a,CLFS 2026 Q4,10.5600,0.8996,0.8996,,no CCN (ADHS id); WI fallback
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),80061,labs,12.0500,,n/a,CLFS 2026 Q4,13.3900,0.8999,0.8999,,no CCN (ADHS id); WI fallback
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),85025,labs,6.9900,,n/a,CLFS 2026 Q4,7.7700,0.8996,0.8996,,no CCN (ADHS id); WI fallback
-ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),43239,scopes,1321.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.3649,1.3716,,no CCN (ADHS id); WI fallback
-ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),45378,scopes,1321.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.3312,1.3378,,no CCN (ADHS id); WI fallback
-ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),45380,scopes,1321.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.0345,1.0396,,no CCN (ADHS id); WI fallback
+ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),43239,scopes,1389.5000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.4357,1.4428,,no CCN (ADHS id); WI fallback
+ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),45378,scopes,1389.5000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.4002,1.4071,,no CCN (ADHS id); WI fallback
+ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),45380,scopes,1389.5000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.0882,1.0935,,no CCN (ADHS id); WI fallback
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),47562,surgery,5855.5000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5361 x (0.6*WI+0.4),6451.0759,0.9077,0.9121,,no CCN (ADHS id); WI fallback
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),49505,surgery,2988.2500,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5341 x (0.6*WI+0.4),3820.5825,0.7821,0.7860,,no CCN (ADHS id); WI fallback
 ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),29881,surgery,2988.2500,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5113 x (0.6*WI+0.4),3491.4940,0.8559,0.8601,,no CCN (ADHS id); WI fallback
@@ -24,9 +24,9 @@ ADHS-MED4487,Abrazo Arizona Heart Hospital,Abrazo (Tenet),66984,surgery,4077.500
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),80053,labs,9.5000,,n/a,CLFS 2026 Q4,10.5600,0.8996,0.8996,,
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),80061,labs,12.0500,,n/a,CLFS 2026 Q4,13.3900,0.8999,0.8999,,
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),85025,labs,6.9900,,n/a,CLFS 2026 Q4,7.7700,0.8996,0.8996,,
-030094,Abrazo Arrowhead Campus,Abrazo (Tenet),43239,scopes,1346.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.3907,1.3976,,
-030094,Abrazo Arrowhead Campus,Abrazo (Tenet),45378,scopes,1346.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.3564,1.3631,,
-030094,Abrazo Arrowhead Campus,Abrazo (Tenet),45380,scopes,1346.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.0541,1.0593,,
+030094,Abrazo Arrowhead Campus,Abrazo (Tenet),43239,scopes,1632.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.6868,1.6951,,
+030094,Abrazo Arrowhead Campus,Abrazo (Tenet),45378,scopes,1632.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.6451,1.6532,,
+030094,Abrazo Arrowhead Campus,Abrazo (Tenet),45380,scopes,1632.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.2785,1.2848,,
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),47562,surgery,5676.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5361 x (0.6*WI+0.4),6451.0759,0.8799,0.8842,,
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),49505,surgery,2666.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5341 x (0.6*WI+0.4),3820.5825,0.6978,0.7012,,
 030094,Abrazo Arrowhead Campus,Abrazo (Tenet),29881,surgery,2650.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5113 x (0.6*WI+0.4),3491.4940,0.7590,0.7627,,
@@ -40,9 +40,9 @@ ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),80048,labs,7.6100,,n/a,CL
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),80053,labs,9.5000,,n/a,CLFS 2026 Q4,10.5600,0.8996,0.8996,,no CCN (ADHS id); WI fallback
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),80061,labs,12.0500,,n/a,CLFS 2026 Q4,13.3900,0.8999,0.8999,,no CCN (ADHS id); WI fallback
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),85025,labs,6.9900,,n/a,CLFS 2026 Q4,7.7700,0.8996,0.8996,,no CCN (ADHS id); WI fallback
-ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),43239,scopes,1549.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.6005,1.6084,,no CCN (ADHS id); WI fallback
-ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),45378,scopes,1549.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.5610,1.5686,,no CCN (ADHS id); WI fallback
-ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),45380,scopes,1549.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.2131,1.2191,,no CCN (ADHS id); WI fallback
+ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),43239,scopes,1892.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.9549,1.9645,,no CCN (ADHS id); WI fallback
+ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),45378,scopes,1892.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.9066,1.9160,,no CCN (ADHS id); WI fallback
+ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),45380,scopes,1892.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.4817,1.4890,,no CCN (ADHS id); WI fallback
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),47562,surgery,5676.0000,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5361 x (0.6*WI+0.4),6451.0759,0.8799,0.8842,,no CCN (ADHS id); WI fallback
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),49505,surgery,2900.2500,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5341 x (0.6*WI+0.4),3820.5825,0.7591,0.7628,,no CCN (ADHS id); WI fallback
 ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),29881,surgery,2650.7500,1.0741,not in Table 2 -> CBSA 38060 FY2026 Table 3 wage index (fallback),OPPS SI J1 APC 5113 x (0.6*WI+0.4),3491.4940,0.7592,0.7629,,no CCN (ADHS id); WI fallback
@@ -56,9 +56,9 @@ ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),66984,surgery,3680.2500,1
 030030,Abrazo Central Campus,Abrazo (Tenet),80053,labs,9.5000,,n/a,CLFS 2026 Q4,10.5600,0.8996,0.8996,,
 030030,Abrazo Central Campus,Abrazo (Tenet),80061,labs,12.0500,,n/a,CLFS 2026 Q4,13.3900,0.8999,0.8999,,
 030030,Abrazo Central Campus,Abrazo (Tenet),85025,labs,6.9900,,n/a,CLFS 2026 Q4,7.7700,0.8996,0.8996,,
-030030,Abrazo Central Campus,Abrazo (Tenet),43239,scopes,1321.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.3649,1.3716,,
-030030,Abrazo Central Campus,Abrazo (Tenet),45378,scopes,1321.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.3312,1.3378,,
-030030,Abrazo Central Campus,Abrazo (Tenet),45380,scopes,1321.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.0345,1.0396,,
+030030,Abrazo Central Campus,Abrazo (Tenet),43239,scopes,1389.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.4357,1.4428,,
+030030,Abrazo Central Campus,Abrazo (Tenet),45378,scopes,1389.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.4002,1.4071,,
+030030,Abrazo Central Campus,Abrazo (Tenet),45380,scopes,1389.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.0882,1.0935,,
 030030,Abrazo Central Campus,Abrazo (Tenet),47562,surgery,5855.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5361 x (0.6*WI+0.4),6451.0759,0.9077,0.9121,,
 030030,Abrazo Central Campus,Abrazo (Tenet),49505,surgery,3372.2500,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5341 x (0.6*WI+0.4),3820.5825,0.8827,0.8870,,
 030030,Abrazo Central Campus,Abrazo (Tenet),29881,surgery,3372.2500,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5113 x (0.6*WI+0.4),3491.4940,0.9658,0.9706,,
@@ -72,9 +72,9 @@ ADHS-MED9481,Abrazo Cave Creek Hospital,Abrazo (Tenet),66984,surgery,3680.2500,1
 030110,Abrazo West Campus,Abrazo (Tenet),80053,labs,9.5000,,n/a,CLFS 2026 Q4,10.5600,0.8996,0.8996,,
 030110,Abrazo West Campus,Abrazo (Tenet),80061,labs,12.0500,,n/a,CLFS 2026 Q4,13.3900,0.8999,0.8999,,
 030110,Abrazo West Campus,Abrazo (Tenet),85025,labs,6.9900,,n/a,CLFS 2026 Q4,7.7700,0.8996,0.8996,,
-030110,Abrazo West Campus,Abrazo (Tenet),43239,scopes,1550.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.6015,1.6094,,
-030110,Abrazo West Campus,Abrazo (Tenet),45378,scopes,1550.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.5620,1.5697,,
-030110,Abrazo West Campus,Abrazo (Tenet),45380,scopes,1550.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.2139,1.2198,,
+030110,Abrazo West Campus,Abrazo (Tenet),43239,scopes,1708.7500,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5301 x (0.6*WI+0.4),967.8280,1.7656,1.7742,,
+030110,Abrazo West Campus,Abrazo (Tenet),45378,scopes,1708.7500,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5311 x (0.6*WI+0.4),992.3414,1.7219,1.7304,,
+030110,Abrazo West Campus,Abrazo (Tenet),45380,scopes,1708.7500,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI T APC 5312 x (0.6*WI+0.4),1276.9150,1.3382,1.3448,,
 030110,Abrazo West Campus,Abrazo (Tenet),47562,surgery,5531.5000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5361 x (0.6*WI+0.4),6451.0759,0.8575,0.8617,,
 030110,Abrazo West Campus,Abrazo (Tenet),49505,surgery,2372.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5341 x (0.6*WI+0.4),3820.5825,0.6208,0.6239,,
 030110,Abrazo West Campus,Abrazo (Tenet),29881,surgery,2372.0000,1.0741,"FY2026 IPPS Table 2 (CMS-1833-F), 'FY 2026 Wage Index With Cap'",OPPS SI J1 APC 5113 x (0.6*WI+0.4),3491.4940,0.6794,0.6827,,

@@ -204,7 +204,7 @@ Copay cap: Part A deductible $1,736; bit for: none (largest wage-adjusted copay 
 | raw/wage/fy2026-ipps-fr-tables-2-3-4a-4b.zip | 863f1cb2c339b1b2… | https://www.cms.gov/files/zip/fy2026-ipps-fr-tables-2-3-4a-4b.zip (downloaded by src/fetch.py; no FY2026 correction-notice tables posted as of 2026-12-25) |
 | verify/raw/ipps25/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip | 3619bef84c6e8d93… | https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip (downloaded by verify/fetch.py; for the ASC 5% cap check only) |
 | raw/deductible/cms-2026-parts-a-b-premiums-deductibles.html | 37c6836f304d04b0… | https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles (downloaded by src/fetch.py) |
-| inputs/hospital-prices-summary.csv | e3f96739492a5cc0… | hospital page summary, frozen 2026-12-25 (inputs/SOURCE.md) |
+| inputs/hospital-prices-summary.csv | af307812d6d6002f… | hospital page summary, frozen 2026-12-25 (inputs/SOURCE.md) |
 | inputs/hospitals.csv | 80a00a5619f5aa59… | hospital story, frozen 2026-12-25 (inputs/SOURCE.md) |
 
 ## Checks
