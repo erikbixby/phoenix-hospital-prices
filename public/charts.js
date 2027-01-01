@@ -82,11 +82,11 @@
     cap.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)';
     table.append(cap);
     const head = mk('tr');
-    head.append(mk('th', 'hname'));
-    const thT = mk('th'); const bT = mk('button'); bT.type = 'button';
+    const thH = mk('th', 'hname'); thH.scope = 'col'; thH.setAttribute('aria-label', 'Hospital'); head.append(thH);
+    const thT = mk('th'); thT.scope = 'col'; const bT = mk('button'); bT.type = 'button';
     bT.textContent = 'Typical' + (mode === 'typical' ? ' ▲' : ''); bT.setAttribute('aria-label', 'Sort by typical price level');
     bT.onclick = () => setSort('typical'); thT.append(bT); head.append(thT);
-    head.append(mk('th', 'gapcol'));
+    const thG = mk('th', 'gapcol'); thG.scope = 'col'; thG.setAttribute('aria-hidden', 'true'); head.append(thG);
     procs.forEach((p) => {
       const th = mk('th'); th.scope = 'col'; const b = mk('button'); b.type = 'button';
       b.textContent = p + (mode === 'col:' + p ? ' ▲' : '');
@@ -246,21 +246,22 @@
     const el = $('spread-bars');
     const rows = D.spread;
     el.replaceChildren();
-    const W = el.clientWidth || 600, rowH = 24;
-    const svg = d3.select(el).append('svg').attr('role', 'img')
+    const W = el.clientWidth || 600, rowH = 24, narrow = W < 480;
+    const shortProc = (s) => (narrow && s.length > 20 ? s.slice(0, 19).trimEnd() + '…' : s);
+    const svg = d3.select(el).append('svg').attr('role', 'group')
       .attr('aria-label', 'Bar chart: highest-to-lowest commercial rate ratio for each procedure');
     const probe = svg.append('text').attr('class', 'lab');
     probe.style('font-weight', '600');
-    let lw = 0; rows.forEach((r) => { probe.text(r.procedure); lw = Math.max(lw, probe.node().getComputedTextLength()); });
+    let lw = 0; rows.forEach((r) => { probe.text(shortProc(r.procedure)); lw = Math.max(lw, probe.node().getComputedTextLength()); });
     probe.remove();
-    const m = { t: 4, r: 44, b: 8, l: Math.ceil(lw) + 14 };
+    const m = { t: 4, r: 44, b: 8, l: Math.min(Math.ceil(lw) + 14, narrow ? Math.floor(W * 0.5) : 999) };
     const H = m.t + m.b + rows.length * rowH;
     svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
     const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.ratio)]).range([m.l, W - m.r]);
     const tip = tipIn(el);
     const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d, i) => `translate(0,${m.t + i * rowH})`);
     g.append('text').attr('class', 'lab').attr('x', m.l - 10).attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
-      .style('font-weight', (d) => (d.procedure === HP.proc ? '600' : null)).text((d) => d.procedure);
+      .style('font-weight', (d) => (d.procedure === HP.proc ? '600' : null)).text((d) => shortProc(d.procedure));
     g.append('rect').attr('x', m.l).attr('y', 5).attr('height', rowH - 10).attr('rx', 3)
       .attr('width', (d) => Math.max(2, x(d.ratio) - m.l)).style('fill', 'var(--accent)')
       .style('opacity', (d) => (d.procedure === HP.proc ? 1 : 0.5));

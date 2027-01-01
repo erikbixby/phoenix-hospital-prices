@@ -556,6 +556,8 @@ Use it for anything, commercial included; credit "Erik Bixby, erikbixby.com".
                'isPartOf': {'@id': SITE + '/#site'}, 'about': {'@id': URL + '#dataset'}}
     if PUBLISHED:
         article['datePublished'] = PUBLISHED + 'T00:00:00-07:00'   # Google wants a time and zone (Phoenix, no DST)
+        modified = max([PUBLISHED] + [d for d, _ in CORRECTIONS])
+        article['dateModified'] = modified + 'T00:00:00-07:00'
     dataset = {'@type': 'Dataset', '@id': URL + '#dataset',
                'name': 'Phoenix-area hospital prices for common procedures',
                'description': (f"Commercial negotiated rates (median across each hospital's commercial plans), "
@@ -674,10 +676,11 @@ def add_refresh_claim(page, records=None):
     records = [r for r in (read_runlog() if records is None else records) if r['outcome'] in OUTCOME_TEXT]
     claim(records, 'the page says when it was last checked (--claim needs at least one completed run)')
     last = max(r['checked_on'] for r in records)
-    # "prices last changed" moves only when a published run moved a figure (not for a downloads-only refresh)
+    # "prices last changed" moves when a published run or correction moved a figure (not for a downloads-only refresh)
     pub = [r['published_on'] for r in records if r['outcome'] == 'published' and r.get('published_on')
            and r.get('figures_moved', True)]
-    changed = max(pub) if pub else PUBLISHED
+    corr_dates = [d for d, _ in CORRECTIONS]
+    changed = max(pub + corr_dates) if (pub or corr_dates) else PUBLISHED
     claim(changed, 'the page says when its prices last changed (needs PUBLISHED or a published run)')
     strip = ('<p class="byline" id="checked"><span>Checked every month by a scheduled job</span>'
              f'<span>Last checked <time datetime="{last}">{nice_date(last)}</time></span>'

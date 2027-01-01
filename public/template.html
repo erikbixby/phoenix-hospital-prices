@@ -88,6 +88,7 @@
     border-radius: 0.4rem;
   }
   .cta:hover, .cta:focus-visible { filter: brightness(1.1); }
+  .cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .cta:active { filter: brightness(0.92); transform: translateY(1px); }
   .section { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 4rem 0 1rem; text-wrap: balance; }
   .fine { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.9rem; }
@@ -212,7 +213,7 @@
   <p>Federal rules make every hospital publish a file of its prices. Almost nobody reads them. This page compares
   {{N_HOSPITALS}} of them, across {{N_PROCEDURES}} common procedures, and shows how much of each file you can actually use.</p>
 
-  <p class="byline"><span>By Erik Bixby</span><span>Hospital files dated <time datetime="{{DATE_OLDEST_ISO}}">{{DATE_OLDEST}}</time>
+  <p class="byline"><span>By <a href="/">Erik Bixby</a></span><span>Hospital files dated <time datetime="{{DATE_OLDEST_ISO}}">{{DATE_OLDEST}}</time>
   to <time datetime="{{DATE_NEWEST_ISO}}">{{DATE_NEWEST}}</time></span><span>{{PUBLISHED_LINE}}</span></p>
 
   <h2 class="section">What the files show</h2>
@@ -389,8 +390,11 @@
   <a href="https://github.com/erikbixby/phoenix-hospital-prices">GitHub</a>, so you can rerun it or check my work.</p>
   <p>Next: <a href="/medicare-prices/">how these commercial rates compare with what Medicare pays the same
   hospitals</a>, and what Medicare pays in a doctor’s office or surgery center instead. And insurer by insurer:
-  <a href="/phoenix-insurer-prices/">no insurer gets the best price at every Phoenix hospital</a>. And for anyone
-  running an office here: <a href="/phoenix-admin-costs/">what an hour of admin work costs a Phoenix business</a>. And for anyone weighing a loan: <a href="/maricopa-sba-loans/">who gets SBA loans in Maricopa County, and how they end</a>. And for anyone selling to new households: <a href="/phoenix-building-permits/">where the Phoenix metro is building new homes</a>.</p>
+  <a href="/phoenix-insurer-prices/">no insurer gets the best price at every Phoenix hospital</a>. Same method on
+  other public files: <a href="/maricopa-new-businesses/">Maricopa County’s record year for new businesses</a>,
+  <a href="/phoenix-admin-costs/">what an hour of admin work costs a Phoenix business</a>,
+  <a href="/maricopa-sba-loans/">who gets SBA loans in Maricopa County</a> and
+  <a href="/phoenix-building-permits/">where the Phoenix metro is building new homes</a>.</p>
   <ul class="downloads">
     <li><a href="/hospital-prices/data/hospital-prices-summary.csv" download>Summary (CSV, {{SUMMARY_KB}})</a>
     <span>{{SUMMARY_ROWS}} rows, one per hospital and procedure: the prices on this page.</span></li>
@@ -407,14 +411,16 @@
   version: the invoices, the quotes, the job history, the export from the system you’ve used for a decade. An
   afternoon with it can show you what nobody has had time to look for: the customers you’re underpricing, the jobs
   that always run long, the report somebody rebuilds by hand every week.</p>
-  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself.</p>
+  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself —
+  <a href="/">see how the $1,200 Workflow Audit works</a>, or read sample Monday briefs for a
+  <a href="/sample-monday-brief.html">med spa</a> or <a href="/sample-law-firm-brief.html">law firm</a>.</p>
 
   <a class="cta" href="https://cal.com/erikbixby/intro" data-cal-link="erikbixby/intro" data-cal-namespace="intro" data-cal-config='{"layout":"month_view"}'>Tell me about your data</a>
   <p class="fine closing">A free 20-minute call, booked right here. Or write to <a href="mailto:hello@erikbixby.com?subject=Our%20data">hello@erikbixby.com</a>.</p>
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© 2026 Erik Bixby</span><span>Samples: <a href="/sample-monday-brief.html">A med spa’s Monday</a> · <a href="/sample-law-firm-brief.html">A law firm’s Monday</a></span><span>Phoenix data: <a href="/hospital-prices/">Hospital prices</a> · <a href="/medicare-prices/">Medicare vs. hospitals</a> · <a href="/phoenix-insurer-prices/">Insurer by insurer</a> · <a href="/maricopa-new-businesses/">New businesses</a> · <a href="/phoenix-admin-costs/">Admin costs</a> · <a href="/maricopa-sba-loans/">SBA loans</a> · <a href="/phoenix-building-permits/">Building permits</a></span><a href="/hospital-prices-case-study.html">How it was built</a><a href="/privacy.html">Privacy</a><a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a></div>
+  <div class="wrap foot"><span>© 2027 Erik Bixby</span> <span>Samples: <a href="/sample-monday-brief.html">A med spa’s Monday</a> · <a href="/sample-law-firm-brief.html">A law firm’s Monday</a></span> <span>Phoenix data: <a href="/hospital-prices/">Hospital prices</a> · <a href="/medicare-prices/">Medicare vs. hospitals</a> · <a href="/phoenix-insurer-prices/">Insurer by insurer</a> · <a href="/maricopa-new-businesses/">New businesses</a> · <a href="/phoenix-admin-costs/">Admin costs</a> · <a href="/maricopa-sba-loans/">SBA loans</a> · <a href="/phoenix-building-permits/">Building permits</a></span> <a href="/hospital-prices-case-study.html">How it was built</a> <a href="/privacy.html">Privacy</a> <a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a></div>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script>
@@ -428,6 +434,7 @@
   const calScript = document.head.querySelector('script[src$="/embed/embed.js"]');
   if (calScript) calScript.addEventListener("load", () => { window.calReady = true; });
   document.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     if (window.calReady && e.target.closest("[data-cal-link]")) e.preventDefault();
   });
   Cal.ns.intro("ui", { hideEventTypeDetails: false, layout: "month_view", cssVarsPerTheme: { light: { "cal-brand": "#1f5c50" }, dark: { "cal-brand": "#7fcbb7" } } });

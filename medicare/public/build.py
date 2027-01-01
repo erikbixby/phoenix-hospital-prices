@@ -403,6 +403,7 @@ def main():
                "isPartOf": {"@id": "https://erikbixby.com/#site"}, "about": {"@id": URL + "#dataset"}}
     if published:
         article["datePublished"] = f"{published.isoformat()}T00:00:00-07:00"
+        article["dateModified"] = f"{published.isoformat()}T00:00:00-07:00"
     dataset = {"@type": "Dataset", "@id": URL + "#dataset",
                "name": "Medicare 2026 Phoenix rates by setting, and Phoenix hospitals' commercial rates as a multiple of Medicare",
                "description": (f"Medicare's calendar-year 2026 payment for {V['N_CODES']} outpatient procedures in "

@@ -84,6 +84,7 @@
     border-radius: 0.4rem;
   }
   .cta:hover, .cta:focus-visible { filter: brightness(1.1); }
+  .cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .cta:active { filter: brightness(0.92); transform: translateY(1px); }
   .section { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 4rem 0 1rem; text-wrap: balance; }
   .fine { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.9rem; }
@@ -184,7 +185,7 @@
   those rates up against what commercial insurers pay {{N_HOSPITALS}} Phoenix-area hospitals, from the hospitals’ own
   price files, for {{N_CODES}} common outpatient procedures.</p>
 
-  <p class="byline"><span>By Erik Bixby</span><span>Medicare rates for calendar year 2026 (CMS files dated {{CMS_FILES_DATED}})</span><span>{{PUBLISHED_LINE}}</span></p>
+  <p class="byline"><span>By <a href="/">Erik Bixby</a></span><span>Medicare rates for calendar year 2026 (CMS files dated {{CMS_FILES_DATED}})</span><span>{{PUBLISHED_LINE}}</span></p>
 
   <section class="basics-box" aria-labelledby="h-basics">
     <h2 id="h-basics">Three things to know first</h2>
@@ -340,14 +341,16 @@
   version: the invoices, the quotes, the job history, the export from the system you’ve used for a decade. An
   afternoon with it can show you what nobody has had time to look for: the customers you’re underpricing, the jobs
   that always run long, the report somebody rebuilds by hand every week.</p>
-  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself.</p>
+  <p>That’s the work I do. I find what your data is telling you, then make the tedious part run itself —
+  <a href="/">see how the $1,200 Workflow Audit works</a>, or read sample Monday briefs for a
+  <a href="/sample-monday-brief.html">med spa</a> or <a href="/sample-law-firm-brief.html">law firm</a>.</p>
 
   <a class="cta" href="https://cal.com/erikbixby/intro" data-cal-link="erikbixby/intro" data-cal-namespace="intro" data-cal-config='{"layout":"month_view"}'>Tell me about your data</a>
   <p class="fine closing">A free 20-minute call, booked right here. Or write to <a href="mailto:hello@erikbixby.com?subject=Our%20data">hello@erikbixby.com</a>.</p>
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© 2026 Erik Bixby</span><span>Samples: <a href="/sample-monday-brief.html">A med spa’s Monday</a> · <a href="/sample-law-firm-brief.html">A law firm’s Monday</a></span><span>Phoenix data: <a href="/hospital-prices/">Hospital prices</a> · <a href="/medicare-prices/">Medicare vs. hospitals</a> · <a href="/phoenix-insurer-prices/">Insurer by insurer</a> · <a href="/maricopa-new-businesses/">New businesses</a> · <a href="/phoenix-admin-costs/">Admin costs</a> · <a href="/maricopa-sba-loans/">SBA loans</a> · <a href="/phoenix-building-permits/">Building permits</a></span><a href="/hospital-prices-case-study.html">How it was built</a><a href="/privacy.html">Privacy</a><a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a></div>
+  <div class="wrap foot"><span>© 2027 Erik Bixby</span> <span>Samples: <a href="/sample-monday-brief.html">A med spa’s Monday</a> · <a href="/sample-law-firm-brief.html">A law firm’s Monday</a></span> <span>Phoenix data: <a href="/hospital-prices/">Hospital prices</a> · <a href="/medicare-prices/">Medicare vs. hospitals</a> · <a href="/phoenix-insurer-prices/">Insurer by insurer</a> · <a href="/maricopa-new-businesses/">New businesses</a> · <a href="/phoenix-admin-costs/">Admin costs</a> · <a href="/maricopa-sba-loans/">SBA loans</a> · <a href="/phoenix-building-permits/">Building permits</a></span> <a href="/hospital-prices-case-study.html">How it was built</a> <a href="/privacy.html">Privacy</a> <a href="mailto:hello@erikbixby.com">hello@erikbixby.com</a></div>
 </footer>
 <script>
 const DATA = {{CHART_DATA_JSON}};
@@ -361,6 +364,7 @@ const DATA = {{CHART_DATA_JSON}};
   const calScript = document.head.querySelector('script[src$="/embed/embed.js"]');
   if (calScript) calScript.addEventListener("load", () => { window.calReady = true; });
   document.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     if (window.calReady && e.target.closest("[data-cal-link]")) e.preventDefault();
   });
   Cal.ns.intro("ui", { hideEventTypeDetails: false, layout: "month_view", cssVarsPerTheme: { light: { "cal-brand": "#1f5c50" }, dark: { "cal-brand": "#7fcbb7" } } });
